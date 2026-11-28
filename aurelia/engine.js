@@ -464,7 +464,11 @@ const Router = (() => {
   let wipeEl = null;
 
   function buildWipe() {
-    if (document.querySelector('.page-wipe')) return;
+    const existing = document.querySelector('.page-wipe');
+    if (existing) {
+      wipeEl = existing;
+      return;
+    }
     const wrap = document.createElement('div');
     wrap.className = 'page-wipe';
     for (let i = 0; i < 5; i++) {
@@ -1306,6 +1310,8 @@ function initPageModules() {
      .card:hover, .card.is-touched { ... }
    ═══════════════════════════════════════════════════════════ */
 function initTouchEffects() {
+  if (window._touchEffectsBound) return;
+  window._touchEffectsBound = true;
   // Only run on real touch devices — skip desktop
   if (!window.matchMedia('(pointer: coarse)').matches) return;
 

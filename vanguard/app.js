@@ -193,7 +193,7 @@
     "price": 88400,
     "priceIsFrom": false,
     "features": [
-      "IQ.Light Matrix",
+      "IQ.Light Matrix LED",
       "Air Suspension"
     ],
     "location": "Germany (EU)",
@@ -764,7 +764,7 @@
     "horsePower": 503,
     "transmission": "Automatic",
     "drivetrain": "AWD",
-    "mileage": 3600,
+    "mileage": 2100,
     "price": 93500,
     "priceIsFrom": false,
     "features": [
@@ -835,8 +835,8 @@
     "price": 58900,
     "priceIsFrom": false,
     "features": [
-      "N e-Shift",
-      "N Drift Optimizer"
+      "Vision Roof",
+      "BOSE Premium Audio"
     ],
     "location": "South Korea",
     "status": "Available to Order",
@@ -858,8 +858,8 @@
     "price": 56400,
     "priceIsFrom": false,
     "features": [
-      "6-Passenger Captain Chairs",
-      "Meridian 14-Speaker"
+      "Augmented Reality HUD",
+      "Meridian Sound System"
     ],
     "location": "South Korea",
     "status": "Available to Order",
@@ -914,7 +914,7 @@
   },
   {
     "q": "Which states do you deliver to?",
-    "a": "Our flagship showroom and handover lounge is located on Camelback Road in Scottsdale, Arizona, and we arrange insured enclosed transport directly to your residence anywhere in the continental United States."
+    "a": "Our flagship showroom and handover lounge is located in Scottsdale, Arizona, and we arrange insured enclosed transport directly to your residence anywhere in the continental United States."
   }
 ];
   var HERO_PHOTO = 'hero.webp';
@@ -992,7 +992,7 @@
     return car.mileage === 0 ? 'New · 0 mi' : num(car.mileage) + ' mi';
   }
   function managerLink(car) {
-    return '#';
+    return 'index.html#request';
   }
   function trapFocus(e, box) {
     if (e.key !== 'Tab' || !box) return;
@@ -1608,7 +1608,7 @@
         '<dl class="modal__specs"></dl>' +
         '<div class="modal__features"></div>' +
         '<p class="modal__price"></p>' +
-        '<a class="btn btn--gold btn--full modal__cta" href="#" target="_blank" rel="noopener noreferrer" data-demo-noop="true" data-cursor="Inquire">Inquire With Concierge</a>' +
+        '<a class="btn btn--gold btn--full modal__cta" href="index.html#request" data-cursor="Inquire">Inquire With Concierge</a>' +
         '<p class="modal__hint">Click any photo to inspect full-screen</p>' +
         '</div>' +
         '</div>';
@@ -1625,6 +1625,21 @@
       els.prev = modal.querySelector('.modal__nav--prev');
       els.next = modal.querySelector('.modal__nav--next');
       modal.querySelector('.modal__close').addEventListener('click', close);
+      els.cta.addEventListener('click', function (e) {
+        var reqSection = document.getElementById('request');
+        if (reqSection) {
+          e.preventDefault();
+          var pickedCar = car;
+          close();
+          var commentBox = document.getElementById('reqComment');
+          if (commentBox && !commentBox.value.trim() && pickedCar) {
+            commentBox.value = carTitle(pickedCar) + ' (' + pickedCar.year + ', ' + pickedCar.location + ')';
+          }
+          reqSection.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+        } else {
+          close();
+        }
+      });
       els.prev.addEventListener('click', function (e) { e.stopPropagation(); setPhoto(photoIndex - 1); });
       els.next.addEventListener('click', function (e) { e.stopPropagation(); setPhoto(photoIndex + 1); });
       els.photos.addEventListener('click', function (e) {
@@ -2170,9 +2185,9 @@
     observer.observe(hero);
   }
   var QUIZ_STEPS = [
-    { key: 'state',  q: 'Preferred vehicle condition?', opts: ['Factory New', 'Certified Pre-Owned', 'Open to Both'] },
+    { key: 'state',  q: 'Preferred vehicle condition?', opts: ['Factory New', 'Pre-Owned', 'Open to Both'] },
     { key: 'from',   q: 'Preferred sourcing hub?',      opts: ['Germany (EU)', 'Domestic USA', 'United Kingdom', 'Dubai (UAE)', 'Switzerland', 'South Korea', 'No Preference'] },
-    { key: 'budget', q: 'Target turnkey budget?',       opts: ['Under $80,000', '$80,000 – $130,000', '$130,000 – $220,000', '$220,000+'] },
+    { key: 'budget', q: 'Target turnkey budget?',       opts: ['Under $80,000', '$80,000 – $130,000', '$130,000 – $220,000', '$220,000 and Above'] },
     { key: 'body',   q: 'Preferred body style?',        opts: ['Executive Sedan', 'Luxury SUV', 'Performance Coupe', 'Sportback / Touring'] }
   ];
   function setupQuiz() {

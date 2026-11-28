@@ -1807,11 +1807,11 @@ body.has-calc-bar {
 .gallery-item__overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(26, 21, 20, 0.70) 0%, transparent 55%);
+  background: linear-gradient(to top, rgba(26, 21, 20, 0.78) 0%, transparent 58%);
   display: flex;
   align-items: flex-end;
   padding: var(--space-4);
-  opacity: 0;
+  opacity: 1;
   transition: opacity var(--dur-medium) var(--ease-out-quart);
 }
 
@@ -1824,6 +1824,15 @@ body.has-calc-bar {
   font-size: var(--text-md);
   color: var(--sunlit-white);
   line-height: 1.2;
+}
+
+.gallery-item__sample {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin-top: 6px;
+  font-weight: 600;
 }
 
 /* Play button */
@@ -3656,4 +3665,21 @@ h6,
   border-top: 1px solid rgba(253, 252, 248, 0.07) !important;
   font-size: 12.5px;
   color: rgba(253, 252, 248, 0.5);
+}
+
+@media (max-width: 900px) {
+  #new-services-grid {
+    flex-direction: column !important;
+  }
+  #new-services-grid > a {
+    height: auto !important;
+    min-height: 200px !important;
+    flex: none !important;
+    width: 100% !important;
+  }
+  #new-services-grid > a > p {
+    -webkit-line-clamp: unset !important;
+    overflow: visible !important;
+    display: block !important;
+  }
 }
