@@ -487,9 +487,26 @@ html.cursor-on #cur-ring {
 }
 
 /* ── 6. NAVIGATION ───────────────────────────────────────── */
-.site-nav {
+.concept-bar {
   position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1005;
+  background: var(--espresso);
+  color: rgba(253, 252, 248, 0.88);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.28);
+  font-family: var(--font-body);
+  font-size: clamp(0.66rem, 1.8vw, 0.74rem);
+  line-height: 1.35;
+  letter-spacing: 0.05em;
+  text-align: center;
+  padding: 6px 16px;
+}
+
+.site-nav {
+  position: fixed;
+  top: var(--concept-h, 30px);
   left: 0;
   right: 0;
   height: var(--nav-height);
@@ -505,7 +522,7 @@ html.cursor-on #cur-ring {
 }
 
 .site-nav.is-hidden {
-  transform: translateY(-100%);
+  transform: translateY(calc(-100% - var(--concept-h, 30px)));
 }
 
 .site-nav.is-scrolled {
@@ -1212,7 +1229,7 @@ html.cursor-on #cur-ring {
   place-items: center;
   position: relative;
   overflow: hidden;
-  padding-top: var(--nav-height);
+  padding-top: calc(var(--nav-height) + var(--concept-h, 30px));
 }
 
 .hero__bg {
@@ -1340,7 +1357,7 @@ html.cursor-on #cur-ring {
 }
 
 .booking-form-wrap {
-  padding: var(--space-12) var(--space-10);
+  padding: calc(var(--space-12) + var(--concept-h, 30px)) var(--space-10) var(--space-12);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -1484,6 +1501,14 @@ html.cursor-on #cur-ring {
   font-size: var(--text-xs);
   color: var(--champagne);
   letter-spacing: 0.1em;
+}
+
+.testimonial-card__sample {
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--espresso-40);
+  margin-top: 4px;
 }
 
 .stars {
@@ -2698,7 +2723,7 @@ body.has-calc-bar {
 }
 
 .section-lg.pt-nav {
-  padding-top: calc(var(--nav-height) + var(--space-10));
+  padding-top: calc(var(--nav-height) + var(--concept-h, 30px) + var(--space-10));
 }
 
 .d-flex {
@@ -2918,7 +2943,7 @@ body.has-calc-bar {
   }
 
   .hero {
-    padding-top: var(--space-10);
+    padding-top: calc(var(--nav-height) + var(--concept-h, 30px) + var(--space-6));
   }
 
   .hero__content {
@@ -3243,7 +3268,7 @@ html.menu-open .calculator-bar {
 
 @media (max-width: 900px) {
   .section-lg.pt-nav {
-    padding-top: calc(var(--nav-height) + var(--space-6)) !important;
+    padding-top: calc(var(--nav-height) + var(--concept-h, 30px) + var(--space-6)) !important;
     padding-bottom: var(--space-8) !important;
   }
 }
@@ -3310,7 +3335,7 @@ h6,
   white-space: nowrap !important;
 }
 
-/* Адаптация типографики внутри видеоплеера для мобильных устройств */
+/* Mobile typography adjustments for video player */
 @media (max-width: 600px) {
   .video-caption {
     bottom: var(--space-3) !important;
@@ -3323,10 +3348,10 @@ h6,
   }
   
   .video-caption .video-title {
-    font-size: var(--text-lg) !important; /* Уменьшаем заголовок с 2xl до lg */
+    font-size: var(--text-lg) !important;
   }
   
-  /* Немного уменьшаем кнопку Play, чтобы освободить пространство */
+  /* Slightly reduce Play button size on compact mobile screens */
   .play-btn {
     width: 48px !important;
     height: 48px !important;
@@ -3345,7 +3370,7 @@ h6,
   background:
     radial-gradient(ellipse 80% 60% at 50% 0%, rgba(190, 155, 90, 0.08) 0%, transparent 60%),
     linear-gradient(160deg, hsl(20, 8%, 9%) 0%, hsl(20, 6%, 7%) 100%);
-  padding-top: calc(var(--nav-height) + var(--space-12));
+  padding-top: calc(var(--nav-height) + var(--concept-h, 30px) + var(--space-12));
   padding-bottom: var(--space-16);
   overflow: hidden;
 }
@@ -3455,7 +3480,7 @@ h6,
 
 @media (max-width: 768px) {
   .studio-hero {
-    padding-top: calc(var(--nav-height) + var(--space-8));
+    padding-top: calc(var(--nav-height) + var(--concept-h, 30px) + var(--space-8));
     padding-bottom: var(--space-10);
   }
 

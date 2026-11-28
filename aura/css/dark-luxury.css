@@ -257,9 +257,25 @@ html.cursor-on #cur-ring {
   pointer-events: none;
 }
 
-.site-nav {
+.concept-bar {
   position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
+  z-index: 95;
+  background: #070b09;
+  border-bottom: 1px solid rgba(52, 211, 153, 0.22);
+  color: var(--text-secondary);
+  font-size: clamp(0.66rem, 1.8vw, 0.74rem);
+  line-height: 1.35;
+  letter-spacing: 0.05em;
+  text-align: center;
+  padding: 0.42rem 1rem;
+}
+
+.site-nav {
+  position: fixed;
+  top: var(--concept-h, 30px);
   left: 0;
   right: 0;
   z-index: 90;
@@ -281,7 +297,7 @@ html.cursor-on #cur-ring {
 }
 
 .site-nav.is-hidden {
-  transform: translateY(-102%);
+  transform: translateY(calc(-100% - var(--concept-h, 30px)));
 }
 
 .nav-logo {
@@ -750,7 +766,7 @@ html.menu-open {
   min-height: 100svh;
   display: flex;
   align-items: flex-end;
-  padding: 8.5rem 0 clamp(3.5rem, 7vw, 5.5rem);
+  padding: calc(8.5rem + var(--concept-h, 30px)) 0 clamp(3.5rem, 7vw, 5.5rem);
   overflow: hidden;
 }
 
@@ -759,7 +775,7 @@ html.menu-open {
   min-height: 68svh;
   display: flex;
   align-items: flex-end;
-  padding: 8.5rem 0 clamp(3rem, 6vw, 4.5rem);
+  padding: calc(8.5rem + var(--concept-h, 30px)) 0 clamp(3rem, 6vw, 4.5rem);
   overflow: hidden;
 }
 
@@ -985,7 +1001,7 @@ html.menu-open {
 }
 
 body.nav-is-hidden .tabs-bar {
-  top: 0;
+  top: var(--concept-h, 30px);
 }
 
 .tabs-bar__inner {
@@ -1157,6 +1173,18 @@ body.nav-is-hidden .tabs-bar {
   text-transform: uppercase;
   color: var(--accent-mint);
   margin-top: 0.75rem;
+}
+
+.testimonial-sample {
+  display: inline-block;
+  margin-top: 0.55rem;
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border: 1px solid var(--rule-subtle);
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
 }
 
 .timeline-item {

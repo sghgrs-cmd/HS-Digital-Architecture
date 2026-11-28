@@ -5,2398 +5,892 @@
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let CARS = [
   {
-    "id": "bmw-x3-2026-4561",
-    "brand": "BMW",
-    "model": "X3",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 258,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 2500,
-    "price": 81800,
-    "priceIsFrom": false,
-    "features": [
-      "M Sport Package"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/bmw-x3/bmw-x3-1.jpg",
-      "images/cars/bmw-x3/bmw-x3-2.jpg",
-      "images/cars/bmw-x3/bmw-x3-3.jpg",
-      "images/cars/bmw-x3/bmw-x3-4.jpg",
-      "images/cars/bmw-x3/bmw-x3-5.jpg",
-      "images/cars/bmw-x3/bmw-x3-6.jpg",
-      "images/cars/bmw-x3/bmw-x3-7.jpg",
-      "images/cars/bmw-x3/bmw-x3-8.jpg"
-    ]
-  },
-  {
-    "id": "mazda-cx-5-2026-6238",
-    "brand": "Mazda",
-    "model": "CX-5",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 155,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 27500,
-    "priceIsFrom": true,
-    "features": [
-      "Executive Flagship Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/mazda-cx5/mazda-cx5-1.jpg",
-      "images/cars/mazda-cx5/mazda-cx5-2.jpg",
-      "images/cars/mazda-cx5/mazda-cx5-3.jpg",
-      "images/cars/mazda-cx5/mazda-cx5-4.jpg",
-      "images/cars/mazda-cx5/mazda-cx5-5.jpg",
-      "images/cars/mazda-cx5/mazda-cx5-6.jpg",
-      "images/cars/mazda-cx5/mazda-cx5-7.jpg",
-      "images/cars/mazda-cx5/mazda-cx5-8.jpg",
-      "images/cars/mazda-cx5/mazda-cx5-9.jpg",
-      "images/cars/mazda-cx5/mazda-cx5-10.jpg"
-    ]
-  },
-  {
-    "id": "nissan-qashqai-2026-8828",
-    "brand": "Nissan",
-    "model": "Qashqai",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 140,
-    "transmission": "CVT",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 24900,
-    "priceIsFrom": true,
-    "features": [
-      "Executive Flagship Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/nissan-qashqai/nissan-qashqai-1.jpg",
-      "images/cars/nissan-qashqai/nissan-qashqai-2.jpg",
-      "images/cars/nissan-qashqai/nissan-qashqai-3.jpg",
-      "images/cars/nissan-qashqai/nissan-qashqai-4.jpg",
-      "images/cars/nissan-qashqai/nissan-qashqai-5.jpg"
-    ]
-  },
-  {
-    "id": "bmw-320l-2023-2445",
-    "brand": "BMW",
-    "model": "320L",
-    "year": 2023,
-    "engineVolume": 2,
-    "horsePower": 156,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 18650,
-    "price": 33600,
-    "priceIsFrom": true,
-    "features": [
-      "M Sport Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/BMW-320L/BMW-320L-1.jpg",
-      "images/cars/BMW-320L/BMW-320L-2.jpg",
-      "images/cars/BMW-320L/BMW-320L-3.jpg",
-      "images/cars/BMW-320L/BMW-320L-4.jpg",
-      "images/cars/BMW-320L/BMW-320L-5.jpg",
-      "images/cars/BMW-320L/BMW-320L-6.jpg",
-      "images/cars/BMW-320L/BMW-320L-7.jpg"
-    ]
-  },
-  {
-    "id": "audi-q3-2021-4273",
-    "brand": "Audi",
-    "model": "Q3",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 160,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 30450,
-    "price": 40800,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Audi-q3/Audi-Q3-1.jpg",
-      "images/cars/Audi-q3/Audi-Q3-10.jpg",
-      "images/cars/Audi-q3/Audi-Q3-11.jpg",
-      "images/cars/Audi-q3/Audi-Q3-12.jpg",
-      "images/cars/Audi-q3/Audi-Q3-13.jpg",
-      "images/cars/Audi-q3/Audi-Q3-14.jpg",
-      "images/cars/Audi-q3/Audi-Q3-15.jpg",
-      "images/cars/Audi-q3/Audi-Q3-2.jpg",
-      "images/cars/Audi-q3/Audi-Q3-3.jpg",
-      "images/cars/Audi-q3/Audi-Q3-4.jpg",
-      "images/cars/Audi-q3/Audi-Q3-5.jpg",
-      "images/cars/Audi-q3/Audi-Q3-6.jpg",
-      "images/cars/Audi-q3/Audi-Q3-7.jpg",
-      "images/cars/Audi-q3/Audi-Q3-8.jpg",
-      "images/cars/Audi-q3/Audi-Q3-9.jpg"
-    ]
-  },
-  {
-    "id": "nissan-x-trail-2026-1120",
-    "brand": "Nissan",
-    "model": "X-Trail",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 141,
-    "transmission": "CVT",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 26600,
-    "priceIsFrom": true,
-    "features": [
-      "360° Surround View"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/nissan-xtrail-2026/nissan-xtrail-2026-1.jpg",
-      "images/cars/nissan-xtrail-2026/nissan-xtrail-2026-2.jpg",
-      "images/cars/nissan-xtrail-2026/nissan-xtrail-2026-3.jpg",
-      "images/cars/nissan-xtrail-2026/nissan-xtrail-2026-4.jpg",
-      "images/cars/nissan-xtrail-2026/nissan-xtrail-2026-5.jpg",
-      "images/cars/nissan-xtrail-2026/nissan-xtrail-2026-6.jpg"
-    ]
-  },
-  {
-    "id": "kia-seltos-2026-8591",
-    "brand": "Kia",
-    "model": "Seltos",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 116,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 23400,
-    "priceIsFrom": true,
-    "features": [
-      "Adaptive Cruise Control",
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/kia-seltos/kia-seltos-1.jpg",
-      "images/cars/kia-seltos/kia-seltos-2.jpg",
-      "images/cars/kia-seltos/kia-seltos-3.jpg",
-      "images/cars/kia-seltos/kia-seltos-4.jpg",
-      "images/cars/kia-seltos/kia-seltos-5.jpg",
-      "images/cars/kia-seltos/kia-seltos-6.jpg"
-    ]
-  },
-  {
-    "id": "hyundai-elantra-2025-3490",
-    "brand": "Hyundai",
-    "model": "Elantra",
+    "id": "porsche-911-carrera-2026",
+    "brand": "Porsche",
+    "model": "911 GT3 RS",
     "year": 2025,
-    "engineVolume": 1.5,
-    "horsePower": 115,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 24200,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/hyundai-elantra-2025/hyundai-elantra-2025-1.jpg",
-      "images/cars/hyundai-elantra-2025/hyundai-elantra-2025-2.jpg",
-      "images/cars/hyundai-elantra-2025/hyundai-elantra-2025-3.jpg",
-      "images/cars/hyundai-elantra-2025/hyundai-elantra-2025-4.jpg",
-      "images/cars/hyundai-elantra-2025/hyundai-elantra-2025-5.jpg",
-      "images/cars/hyundai-elantra-2025/hyundai-elantra-2025-6.jpg",
-      "images/cars/hyundai-elantra-2025/hyundai-elantra-2025-7.jpg",
-      "images/cars/hyundai-elantra-2025/hyundai-elantra-2025-8.jpg"
-    ]
-  },
-  {
-    "id": "geely-coolray-2026-3057",
-    "brand": "Geely",
-    "model": "Coolray",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 122,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 19500,
-    "priceIsFrom": true,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/geely-coolray-2026/geely-coolray-2026-1.jpg",
-      "images/cars/geely-coolray-2026/geely-coolray-2026-10.jpg",
-      "images/cars/geely-coolray-2026/geely-coolray-2026-2.jpg",
-      "images/cars/geely-coolray-2026/geely-coolray-2026-3.jpg",
-      "images/cars/geely-coolray-2026/geely-coolray-2026-4.jpg",
-      "images/cars/geely-coolray-2026/geely-coolray-2026-5.jpg",
-      "images/cars/geely-coolray-2026/geely-coolray-2026-6.jpg",
-      "images/cars/geely-coolray-2026/geely-coolray-2026-7.jpg",
-      "images/cars/geely-coolray-2026/geely-coolray-2026-8.jpg",
-      "images/cars/geely-coolray-2026/geely-coolray-2026-9.jpg"
-    ]
-  },
-  {
-    "id": "kia-kx1-2026-3107",
-    "brand": "Kia",
-    "model": "KX1",
-    "year": 2026,
-    "engineVolume": 1.4,
-    "horsePower": 100,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 18900,
-    "priceIsFrom": true,
-    "features": [
-      "360° Camera Suite"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Kia-kx1-2026/Kia-kx1-2026-1.jpg",
-      "images/cars/Kia-kx1-2026/Kia-kx1-2026-2.jpg",
-      "images/cars/Kia-kx1-2026/Kia-kx1-2026-3.jpg",
-      "images/cars/Kia-kx1-2026/Kia-kx1-2026-4.jpg",
-      "images/cars/Kia-kx1-2026/Kia-kx1-2026-5.jpg",
-      "images/cars/Kia-kx1-2026/Kia-kx1-2026-6.jpg",
-      "images/cars/Kia-kx1-2026/Kia-kx1-2026-7.jpg",
-      "images/cars/Kia-kx1-2026/Kia-kx1-2026-8.jpg",
-      "images/cars/Kia-kx1-2026/Kia-kx1-2026-9.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-t-roc-2026-8203",
-    "brand": "Volkswagen",
-    "model": "T-Roc",
-    "year": 2026,
-    "engineVolume": 1.4,
-    "horsePower": 150,
+    "engineVolume": 4.0,
+    "horsePower": 518,
     "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
+    "drivetrain": "RWD",
     "mileage": 0,
-    "price": 28200,
+    "price": 241300,
     "priceIsFrom": false,
     "features": [
-      "Panoramic Glass Roof"
+      "Sport Chrono Package",
+      "PASM Adaptive Suspension"
     ],
-    "location": "Asia Spec",
+    "location": "Germany (EU)",
     "status": "Available to Order",
     "images": [
-      "images/cars/Volkswagen-T-Roc/Volkswagen-T-Roc-1.jpg",
-      "images/cars/Volkswagen-T-Roc/Volkswagen-T-Roc-2.jpg",
-      "images/cars/Volkswagen-T-Roc/Volkswagen-T-Roc-3.jpg",
-      "images/cars/Volkswagen-T-Roc/Volkswagen-T-Roc-4.jpg",
-      "images/cars/Volkswagen-T-Roc/Volkswagen-T-Roc-5.jpg",
-      "images/cars/Volkswagen-T-Roc/Volkswagen-T-Roc-6.jpg",
-      "images/cars/Volkswagen-T-Roc/Volkswagen-T-Roc-7.jpg"
+      "images/cars/porsche-911-carrera-2026.webp"
     ]
   },
   {
-    "id": "audi-a5-2026-9968",
-    "brand": "Audi",
-    "model": "A5",
+    "id": "porsche-cayenne-coupe-2026",
+    "brand": "Porsche",
+    "model": "Cayenne Coupe",
     "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 204,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 61500,
-    "priceIsFrom": true,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/audi-a5-2026/audi-a5-2026-1.jpg",
-      "images/cars/audi-a5-2026/audi-a5-2026-2.jpg",
-      "images/cars/audi-a5-2026/audi-a5-2026-3.jpg",
-      "images/cars/audi-a5-2026/audi-a5-2026-4.jpg",
-      "images/cars/audi-a5-2026/audi-a5-2026-5.jpg"
-    ]
-  },
-  {
-    "id": "toyota-rav-4-2026-6112",
-    "brand": "Toyota",
-    "model": "RAV-4",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 171,
+    "engineVolume": 3.0,
+    "horsePower": 348,
     "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 43400,
+    "drivetrain": "AWD",
+    "mileage": 1200,
+    "price": 106800,
     "priceIsFrom": false,
     "features": [
-      "Adventure Plus"
+      "Panoramic Roof",
+      "Air Suspension"
     ],
-    "location": "Asia Spec",
+    "location": "Germany (EU)",
     "status": "Available to Order",
     "images": [
-      "images/cars/toyota-rav-4/toyota-rav-4-1.jpg",
-      "images/cars/toyota-rav-4/toyota-rav-4-2.jpg",
-      "images/cars/toyota-rav-4/toyota-rav-4-3.jpg",
-      "images/cars/toyota-rav-4/toyota-rav-4-4.jpg",
-      "images/cars/toyota-rav-4/toyota-rav-4-5.jpg",
-      "images/cars/toyota-rav-4/toyota-rav-4-6.jpg",
-      "images/cars/toyota-rav-4/toyota-rav-4-7.jpg",
-      "images/cars/toyota-rav-4/toyota-rav-4-8.jpg"
+      "images/cars/porsche-cayenne-coupe-2026.webp"
     ]
   },
   {
-    "id": "volkswagen-tharu-xr-2026-99",
-    "brand": "Volkswagen",
-    "model": "Tharu XR",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 110,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 23200,
-    "priceIsFrom": true,
-    "features": [
-      "360° Camera Suite"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-1.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-10.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-11.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-12.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-13.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-14.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-15.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-2.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-3.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-4.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-5.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-6.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-7.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-8.jpg",
-      "images/cars/Volkswagen-Tharu-XR-2026/Volkswagen-Tharu-XR-2026-9.jpg"
-    ]
-  },
-  {
-    "id": "toyota-highlander-2026-1468",
-    "brand": "Toyota",
-    "model": "Highlander",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 248,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 57800,
-    "priceIsFrom": false,
-    "features": [],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Toyota-Highlander-2026/Toyota-Highlander-2026-1.jpg",
-      "images/cars/Toyota-Highlander-2026/Toyota-Highlander-2026-2.jpg",
-      "images/cars/Toyota-Highlander-2026/Toyota-Highlander-2026-3.jpg",
-      "images/cars/Toyota-Highlander-2026/Toyota-Highlander-2026-4.jpg",
-      "images/cars/Toyota-Highlander-2026/Toyota-Highlander-2026-5.jpg",
-      "images/cars/Toyota-Highlander-2026/Toyota-Highlander-2026-6.jpg"
-    ]
-  },
-  {
-    "id": "kia-k3-2026-7546",
-    "brand": "Kia",
-    "model": "K3",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 115,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 22300,
-    "priceIsFrom": true,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/kia-k3/kia-k3-1.jpg",
-      "images/cars/kia-k3/kia-k3-10.jpg",
-      "images/cars/kia-k3/kia-k3-11.jpg",
-      "images/cars/kia-k3/kia-k3-12.jpg",
-      "images/cars/kia-k3/kia-k3-2.jpg",
-      "images/cars/kia-k3/kia-k3-3.jpg",
-      "images/cars/kia-k3/kia-k3-4.jpg",
-      "images/cars/kia-k3/kia-k3-5.jpg",
-      "images/cars/kia-k3/kia-k3-6.jpg",
-      "images/cars/kia-k3/kia-k3-7.jpg",
-      "images/cars/kia-k3/kia-k3-8.jpg",
-      "images/cars/kia-k3/kia-k3-9.jpg"
-    ]
-  },
-  {
-    "id": "mazda-cx-50-2026-923",
-    "brand": "Mazda",
-    "model": "CX-50",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 155,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 36600,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/mazda-cx-50/mazda-cx-50-1.jpg",
-      "images/cars/mazda-cx-50/mazda-cx-50-2.jpg",
-      "images/cars/mazda-cx-50/mazda-cx-50-3.jpg",
-      "images/cars/mazda-cx-50/mazda-cx-50-4.jpg",
-      "images/cars/mazda-cx-50/mazda-cx-50-5.jpg",
-      "images/cars/mazda-cx-50/mazda-cx-50-6.jpg",
-      "images/cars/mazda-cx-50/mazda-cx-50-7.jpg",
-      "images/cars/mazda-cx-50/mazda-cx-50-8.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-tiguan-l-pro-2026-1455",
-    "brand": "Volkswagen",
-    "model": "Tiguan L Pro",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 220,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 51000,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-1.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-10.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-11.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-2.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-3.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-4.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-5.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-6.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-7.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-8.jpg",
-      "images/cars/volkswagen-tiguan-l-pro/volkswagen-tiguan-l-pro-9.jpg"
-    ]
-  },
-  {
-    "id": "hyundai-sonata-2023-6765",
-    "brand": "Hyundai",
-    "model": "Sonata",
-    "year": 2023,
-    "engineVolume": 2,
-    "horsePower": 159,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 26700,
-    "price": 33600,
-    "priceIsFrom": false,
-    "features": [
-      "Nappa Leather Interior"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/hyundai-sonata/hyundai-sonata-1.jpg",
-      "images/cars/hyundai-sonata/hyundai-sonata-2.jpg",
-      "images/cars/hyundai-sonata/hyundai-sonata-3.jpg",
-      "images/cars/hyundai-sonata/hyundai-sonata-4.jpg",
-      "images/cars/hyundai-sonata/hyundai-sonata-5.jpg",
-      "images/cars/hyundai-sonata/hyundai-sonata-6.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-teramont-pro-2026-4538",
-    "brand": "Volkswagen",
-    "model": "Teramont Pro",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 272,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 63800,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-1.jpg",
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-10.jpg",
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-2.jpg",
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-3.jpg",
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-4.jpg",
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-5.jpg",
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-6.jpg",
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-7.jpg",
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-8.jpg",
-      "images/cars/volkswagen-teramont-pro/volkswagen-teramont-pro-9.jpg"
-    ]
-  },
-  {
-    "id": "kia-k5-2023-3069",
-    "brand": "Kia",
-    "model": "K5",
-    "year": 2023,
-    "engineVolume": 2,
-    "horsePower": 160,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 14800,
-    "price": 29900,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/kia-k5/kia-k5-1.jpg",
-      "images/cars/kia-k5/kia-k5-2.jpg",
-      "images/cars/kia-k5/kia-k5-3.jpg",
-      "images/cars/kia-k5/kia-k5-4.jpg",
-      "images/cars/kia-k5/kia-k5-5.jpg",
-      "images/cars/kia-k5/kia-k5-6.jpg"
-    ]
-  },
-  {
-    "id": "honda-vezel-2023-8602",
-    "brand": "Honda",
-    "model": "Vezel",
-    "year": 2023,
-    "engineVolume": 1.5,
-    "horsePower": 124,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 9300,
-    "price": 21600,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Honda-Vezel/Honda-Vezel-1.jpg",
-      "images/cars/Honda-Vezel/Honda-Vezel-2.jpg",
-      "images/cars/Honda-Vezel/Honda-Vezel-3.jpg",
-      "images/cars/Honda-Vezel/Honda-Vezel-4.jpg",
-      "images/cars/Honda-Vezel/Honda-Vezel-5.jpg",
-      "images/cars/Honda-Vezel/Honda-Vezel-6.jpg",
-      "images/cars/Honda-Vezel/Honda-Vezel-7.jpg",
-      "images/cars/Honda-Vezel/Honda-Vezel-8.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-touran-l-2022-2869",
-    "brand": "Volkswagen",
-    "model": "Touran L",
-    "year": 2022,
-    "engineVolume": 1.4,
-    "horsePower": 150,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 3100,
-    "price": 26000,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Volkswagen-Touran-L-280TSI-DSG/Volkswagen-Touran-L-280TSI-DSG-1.jpg",
-      "images/cars/Volkswagen-Touran-L-280TSI-DSG/Volkswagen-Touran-L-280TSI-DSG-2.jpg",
-      "images/cars/Volkswagen-Touran-L-280TSI-DSG/Volkswagen-Touran-L-280TSI-DSG-3.jpg",
-      "images/cars/Volkswagen-Touran-L-280TSI-DSG/Volkswagen-Touran-L-280TSI-DSG-4.jpg",
-      "images/cars/Volkswagen-Touran-L-280TSI-DSG/Volkswagen-Touran-L-280TSI-DSG-5.jpg",
-      "images/cars/Volkswagen-Touran-L-280TSI-DSG/Volkswagen-Touran-L-280TSI-DSG-6.jpg",
-      "images/cars/Volkswagen-Touran-L-280TSI-DSG/Volkswagen-Touran-L-280TSI-DSG-7.jpg"
-    ]
-  },
-  {
-    "id": "mini-countryman-cooper-2022-1189",
-    "brand": "MINI",
-    "model": "Countryman Cooper",
-    "year": 2022,
-    "engineVolume": 1.5,
-    "horsePower": 136,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 23000,
-    "price": 28200,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Mini-Countryman-Cooper/Mini-Countryman-Cooper-1.jpg",
-      "images/cars/Mini-Countryman-Cooper/Mini-Countryman-Cooper-2.jpg",
-      "images/cars/Mini-Countryman-Cooper/Mini-Countryman-Cooper-3.jpg",
-      "images/cars/Mini-Countryman-Cooper/Mini-Countryman-Cooper-4.jpg",
-      "images/cars/Mini-Countryman-Cooper/Mini-Countryman-Cooper-5.jpg",
-      "images/cars/Mini-Countryman-Cooper/Mini-Countryman-Cooper-6.jpg"
-    ]
-  },
-  {
-    "id": "hyundai-tucson-2026-5171",
-    "brand": "Hyundai",
-    "model": "Tucson",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 200,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 41200,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-1.jpg",
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-10.jpg",
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-2.jpg",
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-3.jpg",
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-4.jpg",
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-5.jpg",
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-6.jpg",
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-7.jpg",
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-8.jpg",
-      "images/cars/Hyundai-Tucson/Hyundai-Tucson-9.jpg"
-    ]
-  },
-  {
-    "id": "audi-a5l-2026-9573",
-    "brand": "Audi",
-    "model": "A5L",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 204,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 61700,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/AUDI-A5L/AUDI-A5L-1.jpg",
-      "images/cars/AUDI-A5L/AUDI-A5L-2.jpg",
-      "images/cars/AUDI-A5L/AUDI-A5L-3.jpg",
-      "images/cars/AUDI-A5L/AUDI-A5L-4.jpg",
-      "images/cars/AUDI-A5L/AUDI-A5L-5.jpg",
-      "images/cars/AUDI-A5L/AUDI-A5L-6.jpg"
-    ]
-  },
-  {
-    "id": "lexus-nx200-2025-5669",
-    "brand": "Lexus",
-    "model": "NX200",
+    "id": "bmw-m4-competition-2025",
+    "brand": "BMW",
+    "model": "M4 Competition",
     "year": 2025,
-    "engineVolume": 2,
-    "horsePower": 173,
-    "transmission": "CVT",
-    "drivetrain": "FWD",
-    "mileage": 2500,
-    "price": 61800,
+    "engineVolume": 3.0,
+    "horsePower": 523,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 2100,
+    "price": 94200,
     "priceIsFrom": false,
     "features": [
-      "Panoramic Sunroof"
+      "M Carbon Exterior",
+      "Laserlight Headlamps"
     ],
-    "location": "Asia Spec",
+    "location": "Germany (EU)",
     "status": "Available to Order",
     "images": [
-      "images/cars/Lexus-NX200/Lexus-NX200-1.jpg",
-      "images/cars/Lexus-NX200/Lexus-NX200-2.jpg",
-      "images/cars/Lexus-NX200/Lexus-NX200-3.jpg",
-      "images/cars/Lexus-NX200/Lexus-NX200-4.jpg",
-      "images/cars/Lexus-NX200/Lexus-NX200-5.jpg",
-      "images/cars/Lexus-NX200/Lexus-NX200-6.jpg"
+      "images/cars/bmw-m4-competition-2025.webp"
     ]
   },
   {
-    "id": "toyota-bz3x-2025-8853",
-    "brand": "Toyota",
-    "model": "bZ3X",
+    "id": "bmw-x5-m60i-2026",
+    "brand": "BMW",
+    "model": "X5 M60i",
+    "year": 2026,
+    "engineVolume": 4.4,
+    "horsePower": 523,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 98500,
+    "priceIsFrom": false,
+    "features": [
+      "Executive Package",
+      "Bowers & Wilkins Audio"
+    ],
+    "location": "Germany (EU)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/bmw-x5-m60i-2026.webp"
+    ]
+  },
+  {
+    "id": "mercedes-amg-gt-2025",
+    "brand": "Mercedes-AMG",
+    "model": "GT 63 Coupe",
+    "year": 2025,
+    "engineVolume": 4.0,
+    "horsePower": 577,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 1400,
+    "price": 179000,
+    "priceIsFrom": false,
+    "features": [
+      "AMG Night Package",
+      "Active Ride Control"
+    ],
+    "location": "Germany (EU)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/mercedes-amg-gt-2025.webp"
+    ]
+  },
+  {
+    "id": "mercedes-benz-s580-2026",
+    "brand": "Mercedes-Benz",
+    "model": "S 580 4MATIC",
+    "year": 2026,
+    "engineVolume": 4.0,
+    "horsePower": 496,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 138400,
+    "priceIsFrom": false,
+    "features": [
+      "Executive Rear Lounge",
+      "Burmester 4D"
+    ],
+    "location": "Germany (EU)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/mercedes-benz-s580-2026.webp"
+    ]
+  },
+  {
+    "id": "audi-rs6-avant-2025",
+    "brand": "Audi",
+    "model": "RS 7 Sportback",
+    "year": 2025,
+    "engineVolume": 4.0,
+    "horsePower": 621,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 3200,
+    "price": 131900,
+    "priceIsFrom": false,
+    "features": [
+      "Carbon Ceramic Brakes",
+      "Dynamic Ride Control"
+    ],
+    "location": "Germany (EU)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/audi-rs6-avant-2025.webp"
+    ]
+  },
+  {
+    "id": "audi-q8-prestige-2026",
+    "brand": "Audi",
+    "model": "Q8 S Line",
+    "year": 2026,
+    "engineVolume": 3.0,
+    "horsePower": 335,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 84600,
+    "priceIsFrom": false,
+    "features": [
+      "Bang & Olufsen 3D",
+      "HD Matrix LED"
+    ],
+    "location": "Germany (EU)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/audi-q8-prestige-2026.webp"
+    ]
+  },
+  {
+    "id": "volkswagen-touareg-r-2025",
+    "brand": "Volkswagen",
+    "model": "Touareg R eHybrid",
+    "year": 2025,
+    "engineVolume": 3.0,
+    "horsePower": 456,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 4800,
+    "price": 88400,
+    "priceIsFrom": false,
+    "features": [
+      "IQ.Light Matrix",
+      "Air Suspension"
+    ],
+    "location": "Germany (EU)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/volkswagen-touareg-r-2025.webp"
+    ]
+  },
+  {
+    "id": "porsche-taycan-gts-2025",
+    "brand": "Porsche",
+    "model": "Taycan GTS",
     "year": 2025,
     "engineVolume": null,
-    "horsePower": 204,
+    "evSpecs": "97 kWh · Dual Motor · 690 hp",
+    "horsePower": 690,
     "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 35800,
+    "drivetrain": "AWD",
+    "mileage": 2900,
+    "price": 149500,
     "priceIsFrom": false,
     "features": [
-      "Bespoke Specification"
+      "Porsche Electric Sport Sound",
+      "Rear-Axle Steering"
     ],
-    "location": "Asia Spec",
+    "location": "Germany (EU)",
     "status": "Available to Order",
     "images": [
-      "images/cars/Toyota-bZ3X/Toyota-bZ3X-1.jpg",
-      "images/cars/Toyota-bZ3X/Toyota-bZ3X-2.jpg",
-      "images/cars/Toyota-bZ3X/Toyota-bZ3X-3.jpg",
-      "images/cars/Toyota-bZ3X/Toyota-bZ3X-4.jpg",
-      "images/cars/Toyota-bZ3X/Toyota-bZ3X-5.jpg",
-      "images/cars/Toyota-bZ3X/Toyota-bZ3X-6.jpg",
-      "images/cars/Toyota-bZ3X/Toyota-bZ3X-7.jpg",
-      "images/cars/Toyota-bZ3X/Toyota-bZ3X-8.jpg",
-      "images/cars/Toyota-bZ3X/Toyota-bZ3X-9.jpg"
+      "images/cars/porsche-taycan-gts-2025.webp"
     ]
   },
   {
-    "id": "benda-lfc-700-pro-2026-8003",
-    "brand": "Benda",
-    "model": "LFC 700 pro",
+    "id": "cadillac-escalade-v-2026",
+    "brand": "Cadillac",
+    "model": "Escalade-V",
     "year": 2026,
-    "engineVolume": 0.7,
-    "horsePower": 78,
-    "transmission": "Manual",
-    "drivetrain": "FWD",
+    "engineVolume": 6.2,
+    "horsePower": 682,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
     "mileage": 0,
-    "price": 10700,
+    "price": 162900,
     "priceIsFrom": false,
     "features": [
-      "Bespoke Specification"
+      "Super Cruise",
+      "AKG Studio Reference 36-Speaker"
     ],
-    "location": "Asia Spec",
+    "location": "Domestic USA",
     "status": "Available to Order",
     "images": [
-      "images/cars/Benda-LFC-700-pro/Benda-LFC-700-pro-1.jpg",
-      "images/cars/Benda-LFC-700-pro/Benda-LFC-700-pro-2.jpg",
-      "images/cars/Benda-LFC-700-pro/Benda-LFC-700-pro-3.jpg"
+      "images/cars/cadillac-escalade-v-2026.webp"
     ]
   },
   {
-    "id": "hyundai-santa-fe-2026-5354",
+    "id": "chevrolet-corvette-z06-2025",
+    "brand": "Chevrolet",
+    "model": "Corvette Z06",
+    "year": 2025,
+    "engineVolume": 5.5,
+    "horsePower": 670,
+    "transmission": "Dual-Clutch",
+    "drivetrain": "RWD",
+    "mileage": 950,
+    "price": 138500,
+    "priceIsFrom": false,
+    "features": [
+      "Z07 Performance Package",
+      "Carbon Aero"
+    ],
+    "location": "Domestic USA",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/chevrolet-corvette-z06-2025.webp"
+    ]
+  },
+  {
+    "id": "ford-bronco-raptor-2025",
+    "brand": "Ford",
+    "model": "Bronco Raptor",
+    "year": 2025,
+    "engineVolume": 3.0,
+    "horsePower": 418,
+    "transmission": "Automatic",
+    "drivetrain": "4WD",
+    "mileage": 1800,
+    "price": 94800,
+    "priceIsFrom": false,
+    "features": [
+      "FOX Live Valve Dampers",
+      "37-Inch Beadlock"
+    ],
+    "location": "Domestic USA",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/ford-bronco-raptor-2025.webp"
+    ]
+  },
+  {
+    "id": "ford-f150-raptor-r-2026",
+    "brand": "Ford",
+    "model": "F-150 Raptor R",
+    "year": 2026,
+    "engineVolume": 5.2,
+    "horsePower": 720,
+    "transmission": "Automatic",
+    "drivetrain": "4WD",
+    "mileage": 0,
+    "price": 118900,
+    "priceIsFrom": false,
+    "features": [
+      "Supercharged V8",
+      "Recaro Bucket Seats"
+    ],
+    "location": "Domestic USA",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/ford-f150-raptor-r-2026.webp"
+    ]
+  },
+  {
+    "id": "rivian-r1s-tri-2026",
+    "brand": "Rivian",
+    "model": "R1S Tri-Motor",
+    "year": 2026,
+    "engineVolume": null,
+    "evSpecs": "141 kWh · Tri-Motor · 850 hp",
+    "horsePower": 850,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 108400,
+    "priceIsFrom": false,
+    "features": [
+      "Dynamic Glass Roof",
+      "Air Suspension"
+    ],
+    "location": "Domestic USA",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/rivian-r1s-tri-2026.webp"
+    ]
+  },
+  {
+    "id": "lucid-air-sapphire-2025",
+    "brand": "Lucid",
+    "model": "Air Grand Touring",
+    "year": 2025,
+    "engineVolume": null,
+    "evSpecs": "112 kWh · Dual Motor · 819 hp",
+    "horsePower": 819,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 2200,
+    "price": 114000,
+    "priceIsFrom": false,
+    "features": [
+      "512-Mi EPA Range",
+      "DreamDrive Pro"
+    ],
+    "location": "Domestic USA",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/lucid-air-sapphire-2025.webp"
+    ]
+  },
+  {
+    "id": "jeep-grand-wagoneer-2025",
+    "brand": "Jeep",
+    "model": "Grand Cherokee Summit Reserve",
+    "year": 2025,
+    "engineVolume": 3.6,
+    "horsePower": 375,
+    "transmission": "Automatic",
+    "drivetrain": "4WD",
+    "mileage": 3400,
+    "price": 74800,
+    "priceIsFrom": false,
+    "features": [
+      "McIntosh MX1375 Audio",
+      "Quadra-Lift Air"
+    ],
+    "location": "Domestic USA",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/jeep-grand-wagoneer-2025.webp"
+    ]
+  },
+  {
+    "id": "lincoln-navigator-2026",
+    "brand": "Lincoln",
+    "model": "Navigator Black Label",
+    "year": 2026,
+    "engineVolume": 3.5,
+    "horsePower": 440,
+    "transmission": "Automatic",
+    "drivetrain": "4WD",
+    "mileage": 0,
+    "price": 116500,
+    "priceIsFrom": false,
+    "features": [
+      "48-Inch Panoramic Display",
+      "Revel Ultima 3D"
+    ],
+    "location": "Domestic USA",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/lincoln-navigator-2026.webp"
+    ]
+  },
+  {
+    "id": "range-rover-autobiography-2026",
+    "brand": "Land Rover",
+    "model": "Range Rover Autobiography",
+    "year": 2026,
+    "engineVolume": 4.4,
+    "horsePower": 523,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 176500,
+    "priceIsFrom": false,
+    "features": [
+      "SV Bespoke Leather",
+      "Meridian Signature Audio"
+    ],
+    "location": "United Kingdom",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/range-rover-autobiography-2026.webp"
+    ]
+  },
+  {
+    "id": "defender-110-v8-2025",
+    "brand": "Land Rover",
+    "model": "Defender 110 V8",
+    "year": 2025,
+    "engineVolume": 5.0,
+    "horsePower": 518,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 2600,
+    "price": 119800,
+    "priceIsFrom": false,
+    "features": [
+      "Carpathian Satin Film",
+      "Electronic Air Suspension"
+    ],
+    "location": "United Kingdom",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/defender-110-v8-2025.webp"
+    ]
+  },
+  {
+    "id": "aston-martin-db12-2025",
+    "brand": "Aston Martin",
+    "model": "DB12 Coupe",
+    "year": 2025,
+    "engineVolume": 4.0,
+    "horsePower": 671,
+    "transmission": "Automatic",
+    "drivetrain": "RWD",
+    "mileage": 1100,
+    "price": 254000,
+    "priceIsFrom": false,
+    "features": [
+      "Bowers & Wilkins Audio",
+      "Carbon Ceramic Brakes"
+    ],
+    "location": "United Kingdom",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/aston-martin-db12-2025.webp"
+    ]
+  },
+  {
+    "id": "bentley-continental-gt-2025",
+    "brand": "Bentley",
+    "model": "Continental GT Speed",
+    "year": 2025,
+    "engineVolume": 4.0,
+    "horsePower": 771,
+    "transmission": "Dual-Clutch",
+    "drivetrain": "AWD",
+    "mileage": 1500,
+    "price": 318000,
+    "priceIsFrom": false,
+    "features": [
+      "Rotating Display",
+      "Naim for Bentley"
+    ],
+    "location": "United Kingdom",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/bentley-continental-gt-2025.webp"
+    ]
+  },
+  {
+    "id": "jaguar-f-type-r75-2024",
+    "brand": "Jaguar",
+    "model": "F-Type R75",
+    "year": 2024,
+    "engineVolume": 5.0,
+    "horsePower": 575,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 4100,
+    "price": 112500,
+    "priceIsFrom": false,
+    "features": [
+      "Windsor Leather Performance",
+      "Switchable Active Exhaust"
+    ],
+    "location": "United Kingdom",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/jaguar-f-type-r75-2024.webp"
+    ]
+  },
+  {
+    "id": "mini-jcw-countryman-2026",
+    "brand": "MINI",
+    "model": "John Cooper Works Hardtop",
+    "year": 2025,
+    "engineVolume": 2.0,
+    "horsePower": 228,
+    "transmission": "Dual-Clutch",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 44900,
+    "priceIsFrom": false,
+    "features": [
+      "OLED Circular Display",
+      "Harman Kardon Audio"
+    ],
+    "location": "United Kingdom",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/mini-jcw-countryman-2026.webp"
+    ]
+  },
+  {
+    "id": "mercedes-g63-amg-2026",
+    "brand": "Mercedes-AMG",
+    "model": "G 63 Manufaktur",
+    "year": 2026,
+    "engineVolume": 4.0,
+    "horsePower": 577,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 224000,
+    "priceIsFrom": false,
+    "features": [
+      "Desert Sand Manufaktur",
+      "AMG Performance Exhaust"
+    ],
+    "location": "Dubai (UAE)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/mercedes-g63-amg-2026.webp"
+    ]
+  },
+  {
+    "id": "lamborghini-urus-se-2026",
+    "brand": "Lamborghini",
+    "model": "Urus SE",
+    "year": 2026,
+    "engineVolume": 4.0,
+    "horsePower": 789,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 289000,
+    "priceIsFrom": false,
+    "features": [
+      "Ad Personam Interior",
+      "Carbon Ceramic Brakes"
+    ],
+    "location": "Dubai (UAE)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/lamborghini-urus-se-2026.webp"
+    ]
+  },
+  {
+    "id": "lexus-lx600-vip-2025",
+    "brand": "Lexus",
+    "model": "LX 600 Ultra Luxury",
+    "year": 2025,
+    "engineVolume": 3.4,
+    "horsePower": 409,
+    "transmission": "Automatic",
+    "drivetrain": "4WD",
+    "mileage": 2400,
+    "price": 134800,
+    "priceIsFrom": false,
+    "features": [
+      "4-Seat Executive Lounge",
+      "Mark Levinson 25-Speaker"
+    ],
+    "location": "Dubai (UAE)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/lexus-lx600-vip-2025.webp"
+    ]
+  },
+  {
+    "id": "toyota-land-cruiser-gr-2025",
+    "brand": "Toyota",
+    "model": "Land Cruiser 300 GR-S",
+    "year": 2025,
+    "engineVolume": 3.4,
+    "horsePower": 409,
+    "transmission": "Automatic",
+    "drivetrain": "4WD",
+    "mileage": 3100,
+    "price": 112000,
+    "priceIsFrom": false,
+    "features": [
+      "E-KDSS Suspension",
+      "Triple Differential Locks"
+    ],
+    "location": "Dubai (UAE)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/toyota-land-cruiser-gr-2025.webp"
+    ]
+  },
+  {
+    "id": "rolls-royce-cullinan-2025",
+    "brand": "Rolls-Royce",
+    "model": "Ghost Black Badge",
+    "year": 2025,
+    "engineVolume": 6.75,
+    "horsePower": 592,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 1600,
+    "price": 425000,
+    "priceIsFrom": false,
+    "features": [
+      "Starlight Headliner",
+      "Viewing Suite"
+    ],
+    "location": "Dubai (UAE)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/rolls-royce-cullinan-2025.webp"
+    ]
+  },
+  {
+    "id": "nissan-patrol-nismo-2025",
+    "brand": "Nissan",
+    "model": "Patrol V6 Twin-Turbo",
+    "year": 2025,
+    "engineVolume": 3.5,
+    "horsePower": 425,
+    "transmission": "Automatic",
+    "drivetrain": "4WD",
+    "mileage": 2800,
+    "price": 96500,
+    "priceIsFrom": false,
+    "features": [
+      "Klipsch 12-Speaker Audio",
+      "ProPILOT Assist"
+    ],
+    "location": "Dubai (UAE)",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/nissan-patrol-nismo-2025.webp"
+    ]
+  },
+  {
+    "id": "porsche-911-gt3-2025",
+    "brand": "Porsche",
+    "model": "911 GT3",
+    "year": 2025,
+    "engineVolume": 4.0,
+    "horsePower": 502,
+    "transmission": "Manual",
+    "drivetrain": "RWD",
+    "mileage": 1450,
+    "price": 222500,
+    "priceIsFrom": false,
+    "features": [
+      "PCCB Ceramic Brakes",
+      "Front Axle Lift"
+    ],
+    "location": "Switzerland",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/porsche-911-gt3-2025.webp"
+    ]
+  },
+  {
+    "id": "ferrari-roma-2024",
+    "brand": "Ferrari",
+    "model": "Roma Coupe",
+    "year": 2024,
+    "engineVolume": 3.9,
+    "horsePower": 612,
+    "transmission": "Dual-Clutch",
+    "drivetrain": "RWD",
+    "mileage": 1900,
+    "price": 272000,
+    "priceIsFrom": false,
+    "features": [
+      "Carbon Driver Zone LED",
+      "Magneride Dual Mode"
+    ],
+    "location": "Switzerland",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/ferrari-roma-2024.webp"
+    ]
+  },
+  {
+    "id": "audi-rs-etron-gt-2025",
+    "brand": "Audi",
+    "model": "R8 V10 Performance",
+    "year": 2024,
+    "engineVolume": 5.2,
+    "horsePower": 602,
+    "transmission": "Dual-Clutch",
+    "drivetrain": "AWD",
+    "mileage": 1700,
+    "price": 208900,
+    "priceIsFrom": false,
+    "features": [
+      "Active Suspension",
+      "Matte Carbon Roof"
+    ],
+    "location": "Switzerland",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/audi-rs-etron-gt-2025.webp"
+    ]
+  },
+  {
+    "id": "volvo-xc90-ultra-2026",
+    "brand": "Volvo",
+    "model": "XC60 T8 Polestar Engineered",
+    "year": 2025,
+    "engineVolume": 2.0,
+    "horsePower": 455,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 76900,
+    "priceIsFrom": false,
+    "features": [
+      "Bowers & Wilkins High Fidelity",
+      "Orrefors Crystal Shifter"
+    ],
+    "location": "Switzerland",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/volvo-xc90-ultra-2026.webp"
+    ]
+  },
+  {
+    "id": "bmw-m3-touring-2025",
+    "brand": "BMW",
+    "model": "M3 Competition",
+    "year": 2025,
+    "engineVolume": 3.0,
+    "horsePower": 503,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 3600,
+    "price": 93500,
+    "priceIsFrom": false,
+    "features": [
+      "M Carbon Bucket Seats",
+      "M Drive Professional"
+    ],
+    "location": "Switzerland",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/bmw-m3-touring-2025.webp"
+    ]
+  },
+  {
+    "id": "genesis-gv80-2026",
+    "brand": "Genesis",
+    "model": "GV80 3.5T Prestige",
+    "year": 2026,
+    "engineVolume": 3.5,
+    "horsePower": 375,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 81400,
+    "priceIsFrom": false,
+    "features": [
+      "27-Inch OLED Display",
+      "Bang & Olufsen Audio"
+    ],
+    "location": "South Korea",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/genesis-gv80-2026.webp"
+    ]
+  },
+  {
+    "id": "genesis-g90-2025",
+    "brand": "Genesis",
+    "model": "G80 3.5T Sport Prestige",
+    "year": 2025,
+    "engineVolume": 3.5,
+    "horsePower": 375,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 2900,
+    "price": 74600,
+    "priceIsFrom": false,
+    "features": [
+      "Power Easy-Close Doors",
+      "Rear Executive Lounge"
+    ],
+    "location": "South Korea",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/genesis-g90-2025.webp"
+    ]
+  },
+  {
+    "id": "hyundai-ioniq-5-n-2025",
     "brand": "Hyundai",
-    "model": "Santa Fe",
+    "model": "IONIQ 5 Limited AWD",
+    "year": 2025,
+    "engineVolume": null,
+    "evSpecs": "84 kWh · Dual Motor · 320 hp",
+    "horsePower": 320,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 1500,
+    "price": 58900,
+    "priceIsFrom": false,
+    "features": [
+      "N e-Shift",
+      "N Drift Optimizer"
+    ],
+    "location": "South Korea",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/hyundai-ioniq-5-n-2025.webp"
+    ]
+  },
+  {
+    "id": "kia-ev9-gt-line-2026",
+    "brand": "Kia",
+    "model": "EV6 GT-Line AWD",
+    "year": 2025,
+    "engineVolume": null,
+    "evSpecs": "84 kWh · Dual Motor · 320 hp",
+    "horsePower": 320,
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 56400,
+    "priceIsFrom": false,
+    "features": [
+      "6-Passenger Captain Chairs",
+      "Meridian 14-Speaker"
+    ],
+    "location": "South Korea",
+    "status": "Available to Order",
+    "images": [
+      "images/cars/kia-ev9-gt-line-2026.webp"
+    ]
+  },
+  {
+    "id": "kia-telluride-xpro-2026",
+    "brand": "Kia",
+    "model": "Sorento SX-Prestige X-Pro",
     "year": 2026,
     "engineVolume": 2.5,
     "horsePower": 281,
     "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 1850,
-    "price": 77300,
+    "drivetrain": "AWD",
+    "mileage": 0,
+    "price": 49800,
     "priceIsFrom": false,
     "features": [
-      "Bespoke Specification"
+      "Nappa Leather",
+      "Dual Sunroof"
     ],
     "location": "South Korea",
     "status": "Available to Order",
     "images": [
-      "images/cars/Hyundai-Santa-Fe/Hyundai-Santa-Fe-1.jpg",
-      "images/cars/Hyundai-Santa-Fe/Hyundai-Santa-Fe-2.jpg",
-      "images/cars/Hyundai-Santa-Fe/Hyundai-Santa-Fe-3.jpg",
-      "images/cars/Hyundai-Santa-Fe/Hyundai-Santa-Fe-4.jpg",
-      "images/cars/Hyundai-Santa-Fe/Hyundai-Santa-Fe-5.jpg",
-      "images/cars/Hyundai-Santa-Fe/Hyundai-Santa-Fe-6.jpg",
-      "images/cars/Hyundai-Santa-Fe/Hyundai-Santa-Fe-7.jpg",
-      "images/cars/Hyundai-Santa-Fe/Hyundai-Santa-Fe-8.jpg"
-    ]
-  },
-  {
-    "id": "changan-uni-s-2026-1858",
-    "brand": "Changan",
-    "model": "UNI-S",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 147,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 32100,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Changan-UNI-S/Changan-UNI-S-1.jpg",
-      "images/cars/Changan-UNI-S/Changan-UNI-S-2.jpg",
-      "images/cars/Changan-UNI-S/Changan-UNI-S-3.jpg",
-      "images/cars/Changan-UNI-S/Changan-UNI-S-4.jpg",
-      "images/cars/Changan-UNI-S/Changan-UNI-S-5.jpg",
-      "images/cars/Changan-UNI-S/Changan-UNI-S-6.jpg"
-    ]
-  },
-  {
-    "id": "kia-sportage-2026-242",
-    "brand": "Kia",
-    "model": "Sportage",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 200,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 40100,
-    "priceIsFrom": false,
-    "features": [
-      "360° Camera Suite"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/KIA-Sportage/KIA-Sportage-1.jpg",
-      "images/cars/KIA-Sportage/KIA-Sportage-2.jpg",
-      "images/cars/KIA-Sportage/KIA-Sportage-3.jpg",
-      "images/cars/KIA-Sportage/KIA-Sportage-4.jpg",
-      "images/cars/KIA-Sportage/KIA-Sportage-5.jpg",
-      "images/cars/KIA-Sportage/KIA-Sportage-6.jpg"
-    ]
-  },
-  {
-    "id": "geely-galaxy-starship-7-2026-6564",
-    "brand": "Geely",
-    "model": "Galaxy Starship 7",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 238,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 40700,
-    "priceIsFrom": false,
-    "features": [
-      "Nappa Leather Interior"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-1.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-2.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-3.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-4.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-5.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-6.jpg"
-    ]
-  },
-  {
-    "id": "toyota-camry-2026-4318",
-    "brand": "Toyota",
-    "model": "Camry",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 197,
-    "transmission": "CVT",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 41200,
-    "priceIsFrom": false,
-    "features": [
-      "Nappa Leather Interior"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Toyota-Camry/Toyota-Camry-1.jpg",
-      "images/cars/Toyota-Camry/Toyota-Camry-2.jpg",
-      "images/cars/Toyota-Camry/Toyota-Camry-3.jpg",
-      "images/cars/Toyota-Camry/Toyota-Camry-4.jpg"
-    ]
-  },
-  {
-    "id": "geely-monjaro-2026-6998",
-    "brand": "Geely",
-    "model": "Monjaro",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 272,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 44000,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Geely-Monjaro/Geely-Monjaro-1.jpg",
-      "images/cars/Geely-Monjaro/Geely-Monjaro-2.jpg",
-      "images/cars/Geely-Monjaro/Geely-Monjaro-3.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-sagitar-2022-7500",
-    "brand": "Volkswagen",
-    "model": "Sagitar",
-    "year": 2022,
-    "engineVolume": 1.4,
-    "horsePower": 149,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 34800,
-    "price": 21200,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Volkswagen-Sagitar-2022/Volkswagen-Sagitar-2022-1.jpg",
-      "images/cars/Volkswagen-Sagitar-2022/Volkswagen-Sagitar-2022-2.jpg",
-      "images/cars/Volkswagen-Sagitar-2022/Volkswagen-Sagitar-2022-3.jpg",
-      "images/cars/Volkswagen-Sagitar-2022/Volkswagen-Sagitar-2022-4.jpg",
-      "images/cars/Volkswagen-Sagitar-2022/Volkswagen-Sagitar-2022-5.jpg"
-    ]
-  },
-  {
-    "id": "kia-morning-2023-96",
-    "brand": "Kia",
-    "model": "Morning",
-    "year": 2023,
-    "engineVolume": 1,
-    "horsePower": 76,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 14400,
-    "price": 18400,
-    "priceIsFrom": false,
-    "features": [
-      "360° Camera Suite"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/KIA-MORNING/KIA-MORNING-1.jpg",
-      "images/cars/KIA-MORNING/KIA-MORNING-2.jpg",
-      "images/cars/KIA-MORNING/KIA-MORNING-3.jpg",
-      "images/cars/KIA-MORNING/KIA-MORNING-4.jpg",
-      "images/cars/KIA-MORNING/KIA-MORNING-5.jpg",
-      "images/cars/KIA-MORNING/KIA-MORNING-6.jpg"
-    ]
-  },
-  {
-    "id": "hyundai-venue-2024-931",
-    "brand": "Hyundai",
-    "model": "Venue",
-    "year": 2024,
-    "engineVolume": 1.6,
-    "horsePower": 121,
-    "transmission": "CVT",
-    "drivetrain": "FWD",
-    "mileage": 6150,
-    "price": 23800,
-    "priceIsFrom": false,
-    "features": [
-      "360° Camera Suite"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Hyundai-Venue/Hyundai-Venue-1.jpg",
-      "images/cars/Hyundai-Venue/Hyundai-Venue-10.jpg",
-      "images/cars/Hyundai-Venue/Hyundai-Venue-2.jpg",
-      "images/cars/Hyundai-Venue/Hyundai-Venue-3.jpg",
-      "images/cars/Hyundai-Venue/Hyundai-Venue-4.jpg",
-      "images/cars/Hyundai-Venue/Hyundai-Venue-5.jpg",
-      "images/cars/Hyundai-Venue/Hyundai-Venue-6.jpg",
-      "images/cars/Hyundai-Venue/Hyundai-Venue-7.jpg",
-      "images/cars/Hyundai-Venue/Hyundai-Venue-8.jpg",
-      "images/cars/Hyundai-Venue/Hyundai-Venue-9.jpg"
-    ]
-  },
-  {
-    "id": "zeekr-8x-2026-2817",
-    "brand": "Zeekr",
-    "model": "8X",
-    "year": 2026,
-    "engineVolume": null,
-    "horsePower": 898,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 118400,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Zeekr-8X/Zeekr-8X-1.jpg",
-      "images/cars/Zeekr-8X/Zeekr-8X-2.jpg",
-      "images/cars/Zeekr-8X/Zeekr-8X-3.jpg",
-      "images/cars/Zeekr-8X/Zeekr-8X-4.jpg"
-    ]
-  },
-  {
-    "id": "changan-qiyuan-q05-2025-9545",
-    "brand": "Changan",
-    "model": "Qiyuan Q05",
-    "year": 2025,
-    "engineVolume": null,
-    "horsePower": 163,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 5450,
-    "price": 28200,
-    "priceIsFrom": false,
-    "features": [
-      "360° Camera Suite"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Changan-Qiyuan-Q05/Changan-Qiyuan-Q05-1.jpg",
-      "images/cars/Changan-Qiyuan-Q05/Changan-Qiyuan-Q05-2.jpg",
-      "images/cars/Changan-Qiyuan-Q05/Changan-Qiyuan-Q05-3.jpg",
-      "images/cars/Changan-Qiyuan-Q05/Changan-Qiyuan-Q05-4.jpg",
-      "images/cars/Changan-Qiyuan-Q05/Changan-Qiyuan-Q05-5.jpg",
-      "images/cars/Changan-Qiyuan-Q05/Changan-Qiyuan-Q05-6.jpg",
-      "images/cars/Changan-Qiyuan-Q05/Changan-Qiyuan-Q05-7.jpg",
-      "images/cars/Changan-Qiyuan-Q05/Changan-Qiyuan-Q05-8.jpg",
-      "images/cars/Changan-Qiyuan-Q05/Changan-Qiyuan-Q05-9.jpg"
-    ]
-  },
-  {
-    "id": "skoda-superb-2021-3387",
-    "brand": "Skoda",
-    "model": "Superb",
-    "year": 2021,
-    "engineVolume": 1.4,
-    "horsePower": 150,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 21600,
-    "price": 24900,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Skoda-Superb/Skoda-Superb-1.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-2.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-3.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-4.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-5.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-6.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-7.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-8.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-9.jpg"
-    ]
-  },
-  {
-    "id": "toyota-yaris-l-2022-8396",
-    "brand": "Toyota",
-    "model": "YARiS L",
-    "year": 2022,
-    "engineVolume": 1.5,
-    "horsePower": 111,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 25500,
-    "price": 18400,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Toyota-YARiS-L/Toyota-YARiS-L-1.jpg",
-      "images/cars/Toyota-YARiS-L/Toyota-YARiS-L-2.jpg",
-      "images/cars/Toyota-YARiS-L/Toyota-YARiS-L-3.jpg",
-      "images/cars/Toyota-YARiS-L/Toyota-YARiS-L-4.jpg",
-      "images/cars/Toyota-YARiS-L/Toyota-YARiS-L-5.jpg",
-      "images/cars/Toyota-YARiS-L/Toyota-YARiS-L-6.jpg",
-      "images/cars/Toyota-YARiS-L/Toyota-YARiS-L-7.jpg",
-      "images/cars/Toyota-YARiS-L/Toyota-YARiS-L-8.jpg"
-    ]
-  },
-  {
-    "id": "bmw-x1-2023-2673",
-    "brand": "BMW",
-    "model": "X1",
-    "year": 2023,
-    "engineVolume": 1.5,
-    "horsePower": 156,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 24850,
-    "price": 34700,
-    "priceIsFrom": false,
-    "features": [
-      "M Sport Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/BMW-x1/BMW-x1-1.jpg",
-      "images/cars/BMW-x1/BMW-x1-2.jpg",
-      "images/cars/BMW-x1/BMW-x1-3.jpg",
-      "images/cars/BMW-x1/BMW-x1-4.jpg",
-      "images/cars/BMW-x1/BMW-x1-5.jpg",
-      "images/cars/BMW-x1/BMW-x1-6.jpg",
-      "images/cars/BMW-x1/BMW-x1-7.jpg"
-    ]
-  },
-  {
-    "id": "skoda-kamiq-2023-1013",
-    "brand": "Skoda",
-    "model": "Kamiq",
-    "year": 2023,
-    "engineVolume": 1.5,
-    "horsePower": 109,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 7450,
-    "price": 24500,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Skoda-Kamiq/Skoda-Kamiq-1.jpg",
-      "images/cars/Skoda-Kamiq/Skoda-Kamiq-2.jpg",
-      "images/cars/Skoda-Kamiq/Skoda-Kamiq-3.jpg",
-      "images/cars/Skoda-Kamiq/Skoda-Kamiq-4.jpg",
-      "images/cars/Skoda-Kamiq/Skoda-Kamiq-5.jpg",
-      "images/cars/Skoda-Kamiq/Skoda-Kamiq-6.jpg",
-      "images/cars/Skoda-Kamiq/Skoda-Kamiq-7.jpg"
-    ]
-  },
-  {
-    "id": "toyota-corolla-2022-9705",
-    "brand": "Toyota",
-    "model": "Corolla",
-    "year": 2022,
-    "engineVolume": 1.2,
-    "horsePower": 116,
-    "transmission": "CVT",
-    "drivetrain": "FWD",
-    "mileage": 21750,
-    "price": 21600,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Sunroof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Toyota-Corolla/Toyota-Corolla-1.jpg",
-      "images/cars/Toyota-Corolla/Toyota-Corolla-2.jpg",
-      "images/cars/Toyota-Corolla/Toyota-Corolla-3.jpg",
-      "images/cars/Toyota-Corolla/Toyota-Corolla-4.jpg",
-      "images/cars/Toyota-Corolla/Toyota-Corolla-5.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-golf-2023-680",
-    "brand": "Volkswagen",
-    "model": "Golf",
-    "year": 2023,
-    "engineVolume": 1.4,
-    "horsePower": 149,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 22350,
-    "price": 26000,
-    "priceIsFrom": false,
-    "features": [
-      "Sport Appearance Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/VW-Golf/VW-Golf-1.jpg",
-      "images/cars/VW-Golf/VW-Golf-2.jpg",
-      "images/cars/VW-Golf/VW-Golf-3.jpg",
-      "images/cars/VW-Golf/VW-Golf-4.jpg",
-      "images/cars/VW-Golf/VW-Golf-5.jpg",
-      "images/cars/VW-Golf/VW-Golf-6.jpg",
-      "images/cars/VW-Golf/VW-Golf-7.jpg"
-    ]
-  },
-  {
-    "id": "skoda-octavia-2023-9341",
-    "brand": "Skoda",
-    "model": "Octavia",
-    "year": 2023,
-    "engineVolume": 1.4,
-    "horsePower": 149,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 8100,
-    "price": 26600,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Skoda-Octavia/Skoda-Octavia-1.jpg",
-      "images/cars/Skoda-Octavia/Skoda-Octavia-2.jpg",
-      "images/cars/Skoda-Octavia/Skoda-Octavia-3.jpg",
-      "images/cars/Skoda-Octavia/Skoda-Octavia-4.jpg",
-      "images/cars/Skoda-Octavia/Skoda-Octavia-5.jpg",
-      "images/cars/Skoda-Octavia/Skoda-Octavia-6.jpg",
-      "images/cars/Skoda-Octavia/Skoda-Octavia-7.jpg",
-      "images/cars/Skoda-Octavia/Skoda-Octavia-8.jpg"
-    ]
-  },
-  {
-    "id": "mazda-cx-30-2023-6835",
-    "brand": "Mazda",
-    "model": "CX-30",
-    "year": 2023,
-    "engineVolume": 2,
-    "horsePower": 158,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 12450,
-    "price": 27300,
-    "priceIsFrom": false,
-    "features": [
-      "Nappa Leather Interior"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Mazda-CX-30/Mazda-CX-30-1.jpg",
-      "images/cars/Mazda-CX-30/Mazda-CX-30-2.jpg",
-      "images/cars/Mazda-CX-30/Mazda-CX-30-3.jpg",
-      "images/cars/Mazda-CX-30/Mazda-CX-30-4.jpg",
-      "images/cars/Mazda-CX-30/Mazda-CX-30-5.jpg",
-      "images/cars/Mazda-CX-30/Mazda-CX-30-6.jpg"
-    ]
-  },
-  {
-    "id": "jetta-vs7-2022-8248",
-    "brand": "Jetta",
-    "model": "VS7",
-    "year": 2022,
-    "engineVolume": 1.4,
-    "horsePower": 150,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 24850,
-    "price": 22700,
-    "priceIsFrom": true,
-    "features": [
-      "360° Camera Suite"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Jetta-VS7/Jetta-VS7-1.jpg",
-      "images/cars/Jetta-VS7/Jetta-VS7-2.jpg",
-      "images/cars/Jetta-VS7/Jetta-VS7-3.jpg",
-      "images/cars/Jetta-VS7/Jetta-VS7-4.jpg",
-      "images/cars/Jetta-VS7/Jetta-VS7-5.jpg",
-      "images/cars/Jetta-VS7/Jetta-VS7-6.jpg"
-    ]
-  },
-  {
-    "id": "audi-q5-2026-6512",
-    "brand": "Audi",
-    "model": "Q5",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 204,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 61800,
-    "priceIsFrom": false,
-    "features": [
-      "Sport Appearance Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Audi-Q5/Audi-Q5-1.jpg",
-      "images/cars/Audi-Q5/Audi-Q5-2.jpg",
-      "images/cars/Audi-Q5/Audi-Q5-3.jpg",
-      "images/cars/Audi-Q5/Audi-Q5-4.jpg",
-      "images/cars/Audi-Q5/Audi-Q5-5.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-jetta-2026-4379",
-    "brand": "Volkswagen",
-    "model": "Jetta",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 158,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 24900,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Sunroof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/volkswagen-jetta/volkswagen-jetta-1.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-2.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-3.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-4.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-5.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-6.jpg"
-    ]
-  },
-  {
-    "id": "audi-a3-2023-8411",
-    "brand": "Audi",
-    "model": "A3",
-    "year": 2023,
-    "engineVolume": 1.4,
-    "horsePower": 150,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 21750,
-    "price": 23800,
-    "priceIsFrom": true,
-    "features": [
-      "Sport Appearance Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Audi-A3/Audi-A3-1.jpg",
-      "images/cars/Audi-A3/Audi-A3-10.jpg",
-      "images/cars/Audi-A3/Audi-A3-11.jpg",
-      "images/cars/Audi-A3/Audi-A3-2.jpg",
-      "images/cars/Audi-A3/Audi-A3-3.jpg",
-      "images/cars/Audi-A3/Audi-A3-4.jpg",
-      "images/cars/Audi-A3/Audi-A3-5.jpg",
-      "images/cars/Audi-A3/Audi-A3-6.jpg",
-      "images/cars/Audi-A3/Audi-A3-7.jpg",
-      "images/cars/Audi-A3/Audi-A3-8.jpg",
-      "images/cars/Audi-A3/Audi-A3-9.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-passat-2023-4209",
-    "brand": "Volkswagen",
-    "model": "Passat",
-    "year": 2023,
-    "engineVolume": 1.4,
-    "horsePower": 150,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 18650,
-    "price": 26000,
-    "priceIsFrom": true,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-1.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-10.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-11.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-2.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-3.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-4.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-5.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-6.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-7.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-8.jpg",
-      "images/cars/Volkswagen-Passat/Volkswagen-Passat-9.jpg"
-    ]
-  },
-  {
-    "id": "audi-q2-2022-548",
-    "brand": "Audi",
-    "model": "Q2",
-    "year": 2022,
-    "engineVolume": 1.4,
-    "horsePower": 150,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 27950,
-    "price": 24900,
-    "priceIsFrom": true,
-    "features": [
-      "Sport Appearance Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Audi-Q2/Audi-Q2-1.jpg",
-      "images/cars/Audi-Q2/Audi-Q2-10.jpg",
-      "images/cars/Audi-Q2/Audi-Q2-2.jpg",
-      "images/cars/Audi-Q2/Audi-Q2-3.jpg",
-      "images/cars/Audi-Q2/Audi-Q2-4.jpg",
-      "images/cars/Audi-Q2/Audi-Q2-5.jpg",
-      "images/cars/Audi-Q2/Audi-Q2-6.jpg",
-      "images/cars/Audi-Q2/Audi-Q2-7.jpg",
-      "images/cars/Audi-Q2/Audi-Q2-8.jpg",
-      "images/cars/Audi-Q2/Audi-Q2-9.jpg"
-    ]
-  },
-  {
-    "id": "bmw-120i-2023-6629",
-    "brand": "BMW",
-    "model": "120i",
-    "year": 2023,
-    "engineVolume": 1.5,
-    "horsePower": 136,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 18650,
-    "price": 21200,
-    "priceIsFrom": true,
-    "features": [
-      "M Sport Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/BMW-120i/BMW-120i-1.jpg",
-      "images/cars/BMW-120i/BMW-120i-10.jpg",
-      "images/cars/BMW-120i/BMW-120i-11.jpg",
-      "images/cars/BMW-120i/BMW-120i-2.jpg",
-      "images/cars/BMW-120i/BMW-120i-3.jpg",
-      "images/cars/BMW-120i/BMW-120i-4.jpg",
-      "images/cars/BMW-120i/BMW-120i-5.jpg",
-      "images/cars/BMW-120i/BMW-120i-6.jpg",
-      "images/cars/BMW-120i/BMW-120i-8.jpg",
-      "images/cars/BMW-120i/BMW-120i-9.jpg"
-    ]
-  },
-  {
-    "id": "mercedes-benz-gla-2022-7035",
-    "brand": "Mercedes-Benz",
-    "model": "GLA",
-    "year": 2022,
-    "engineVolume": 1.3,
-    "horsePower": 136,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 24850,
-    "price": 32500,
-    "priceIsFrom": true,
-    "features": [
-      "AMG Line Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Mercedes-GLA/Mercedes-GLA-1.jpg",
-      "images/cars/Mercedes-GLA/Mercedes-GLA-10.jpg",
-      "images/cars/Mercedes-GLA/Mercedes-GLA-2.jpg",
-      "images/cars/Mercedes-GLA/Mercedes-GLA-3.jpg",
-      "images/cars/Mercedes-GLA/Mercedes-GLA-4.jpg",
-      "images/cars/Mercedes-GLA/Mercedes-GLA-5.jpg",
-      "images/cars/Mercedes-GLA/Mercedes-GLA-6.jpg",
-      "images/cars/Mercedes-GLA/Mercedes-GLA-7.jpg",
-      "images/cars/Mercedes-GLA/Mercedes-GLA-8.jpg",
-      "images/cars/Mercedes-GLA/Mercedes-GLA-9.jpg"
-    ]
-  },
-  {
-    "id": "bmw-x2-2022-371",
-    "brand": "BMW",
-    "model": "X2",
-    "year": 2022,
-    "engineVolume": 1.5,
-    "horsePower": 136,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 21750,
-    "price": 21600,
-    "priceIsFrom": false,
-    "features": [
-      "M Sport Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/BMW-X2/BMW-X2-1.jpg",
-      "images/cars/BMW-X2/BMW-X2-10.jpg",
-      "images/cars/BMW-X2/BMW-X2-11.jpg",
-      "images/cars/BMW-X2/BMW-X2-2.jpg",
-      "images/cars/BMW-X2/BMW-X2-3.jpg",
-      "images/cars/BMW-X2/BMW-X2-4.jpg",
-      "images/cars/BMW-X2/BMW-X2-5.jpg",
-      "images/cars/BMW-X2/BMW-X2-6.jpg",
-      "images/cars/BMW-X2/BMW-X2-7.jpg",
-      "images/cars/BMW-X2/BMW-X2-8.jpg",
-      "images/cars/BMW-X2/BMW-X2-9.jpg"
-    ]
-  },
-  {
-    "id": "mercedes-benz-a-class-180l-2022-7727",
-    "brand": "Mercedes-Benz",
-    "model": "A-Class 180L",
-    "year": 2022,
-    "engineVolume": 1.3,
-    "horsePower": 136,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 21750,
-    "price": 24900,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Glass Roof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-1.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-10.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-11.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-12.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-2.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-3.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-4.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-5.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-6.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-7.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-8.jpg",
-      "images/cars/Mercedes-A-Class-180L/Mercedes-A-Class-180L-9.jpg"
-    ]
-  },
-  {
-    "id": "subaru-forester-2022-7250",
-    "brand": "Subaru",
-    "model": "Forester",
-    "year": 2022,
-    "engineVolume": 2,
-    "horsePower": 154,
-    "transmission": "CVT",
-    "drivetrain": "FWD",
-    "mileage": 24850,
-    "price": 32500,
-    "priceIsFrom": false,
-    "features": [
-      "Executive Trim"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Subaru-Forester/Subaru-Forester-1.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-10.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-11.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-12.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-2.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-3.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-4.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-5.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-6.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-7.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-8.jpg",
-      "images/cars/Subaru-Forester/Subaru-Forester-9.jpg"
-    ]
-  },
-  {
-    "id": "mercedes-benz-glb-2022-8696",
-    "brand": "Mercedes-Benz",
-    "model": "GLB",
-    "year": 2022,
-    "engineVolume": 1.3,
-    "horsePower": 136,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 24850,
-    "price": 32500,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Mercedes-GLB/Mercedes-GLB-1.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-10.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-11.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-12.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-13.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-2.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-3.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-4.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-5.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-6.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-7.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-8.jpg",
-      "images/cars/Mercedes-GLB/Mercedes-GLB-9.jpg"
-    ]
-  },
-  {
-    "id": "honda-civic-2022-7168",
-    "brand": "Honda",
-    "model": "Civic",
-    "year": 2022,
-    "engineVolume": 1.5,
-    "horsePower": 129,
-    "transmission": "CVT",
-    "drivetrain": "FWD",
-    "mileage": 21750,
-    "price": 21600,
-    "priceIsFrom": false,
-    "features": [
-      "Panoramic Sunroof"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-1.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-10.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-11.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-12.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-13.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-2.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-3.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-4.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-5.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-6.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-7.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-8.jpg",
-      "images/cars/Honda-Civic-2022/Honda-Civic-2022-9.jpg"
-    ]
-  },
-  {
-    "id": "mazda-3-axela-2026-6003",
-    "brand": "Mazda",
-    "model": "3 Axela",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 158,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 0,
-    "price": 27100,
-    "priceIsFrom": false,
-    "features": [
-      "Nappa Leather Interior"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/mazda-3-axela-2026/mazda-3-axela-2026-1.jpg",
-      "images/cars/mazda-3-axela-2026/mazda-3-axela-2026-2.jpg",
-      "images/cars/mazda-3-axela-2026/mazda-3-axela-2026-3.jpg",
-      "images/cars/mazda-3-axela-2026/mazda-3-axela-2026-4.jpg",
-      "images/cars/mazda-3-axela-2026/mazda-3-axela-2026-5.jpg",
-      "images/cars/mazda-3-axela-2026/mazda-3-axela-2026-6.jpg",
-      "images/cars/mazda-3-axela-2026/mazda-3-axela-2026-7.jpg",
-      "images/cars/mazda-3-axela-2026/mazda-3-axela-2026-8.jpg"
-    ]
-  },
-  {
-    "id": "hyundai-avante-2023-8775",
-    "brand": "Hyundai",
-    "model": "Avante",
-    "year": 2023,
-    "engineVolume": 1.6,
-    "horsePower": 123,
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "mileage": 26700,
-    "price": 20500,
-    "priceIsFrom": false,
-    "features": [
-      "Heated Seats"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/hyundai-avante-2023/hyundai-avante-2023-1.jpg",
-      "images/cars/hyundai-avante-2023/hyundai-avante-2023-2.jpg",
-      "images/cars/hyundai-avante-2023/hyundai-avante-2023-3.jpg",
-      "images/cars/hyundai-avante-2023/hyundai-avante-2023-4.jpg",
-      "images/cars/hyundai-avante-2023/hyundai-avante-2023-5.jpg",
-      "images/cars/hyundai-avante-2023/hyundai-avante-2023-6.jpg",
-      "images/cars/hyundai-avante-2023/hyundai-avante-2023-7.jpg",
-      "images/cars/hyundai-avante-2023/hyundai-avante-2023-8.jpg",
-      "images/cars/hyundai-avante-2023/hyundai-avante-2023-9.jpg"
-    ]
-  },
-  {
-    "id": "gac-trumpchi-m6-2022-3117",
-    "brand": "GAC Trumpchi",
-    "model": "M6",
-    "year": 2022,
-    "engineVolume": 1.5,
-    "horsePower": 158,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "FWD",
-    "mileage": 23600,
-    "price": 24900,
-    "priceIsFrom": false,
-    "features": [
-      "Executive Flagship Package"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/gac-trumpchi-m6/gac-trumpchi-m6-1.jpg",
-      "images/cars/gac-trumpchi-m6/gac-trumpchi-m6-2.jpg",
-      "images/cars/gac-trumpchi-m6/gac-trumpchi-m6-3.jpg",
-      "images/cars/gac-trumpchi-m6/gac-trumpchi-m6-4.jpg",
-      "images/cars/gac-trumpchi-m6/gac-trumpchi-m6-5.jpg",
-      "images/cars/gac-trumpchi-m6/gac-trumpchi-m6-6.jpg",
-      "images/cars/gac-trumpchi-m6/gac-trumpchi-m6-7.jpg"
-    ]
-  },
-  {
-    "id": "honda-xrv-2023-3581",
-    "brand": "Honda",
-    "model": "XRV",
-    "year": 2023,
-    "engineVolume": 1.5,
-    "horsePower": 124,
-    "transmission": "CVT",
-    "drivetrain": "FWD",
-    "mileage": 27950,
-    "price": 24500,
-    "priceIsFrom": false,
-    "features": [],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/honda-xrv/honda-xrv-1.jpg",
-      "images/cars/honda-xrv/honda-xrv-2.jpg",
-      "images/cars/honda-xrv/honda-xrv-3.jpg",
-      "images/cars/honda-xrv/honda-xrv-4.jpg",
-      "images/cars/honda-xrv/honda-xrv-5.jpg",
-      "images/cars/honda-xrv/honda-xrv-6.jpg",
-      "images/cars/honda-xrv/honda-xrv-7.jpg",
-      "images/cars/honda-xrv/honda-xrv-8.jpg",
-      "images/cars/honda-xrv/honda-xrv-9.jpg",
-      "images/cars/honda-xrv/honda-xrv-10.jpg"
-    ]
-  },
-  {
-    "id": "toyota-wildlander-2026-6194",
-    "brand": "Toyota",
-    "model": "Wildlander",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 171,
-    "transmission": "CVT",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 46200,
-    "priceIsFrom": false,
-    "features": [],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/toyota-wildlander/toyota-wildlander-1.jpg",
-      "images/cars/toyota-wildlander/toyota-wildlander-2.jpg",
-      "images/cars/toyota-wildlander/toyota-wildlander-3.jpg",
-      "images/cars/toyota-wildlander/toyota-wildlander-4.jpg",
-      "images/cars/toyota-wildlander/toyota-wildlander-5.jpg",
-      "images/cars/toyota-wildlander/toyota-wildlander-6.jpg",
-      "images/cars/toyota-wildlander/toyota-wildlander-7.jpg"
-    ]
-  },
-  {
-    "id": "kia-niro-2022",
-    "brand": "KIA",
-    "model": "Niro",
-    "year": 2022,
-    "engineVolume": 1.6,
-    "horsePower": 141,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "AWD",
-    "mileage": 23600,
-    "price": 24900,
-    "priceIsFrom": false,
-    "features": [
-      "Hybrid Powertrain"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/kia-niro/kia-niro-1.jpg",
-      "images/cars/kia-niro/kia-niro-2.jpg",
-      "images/cars/kia-niro/kia-niro-3.jpg",
-      "images/cars/kia-niro/kia-niro-4.jpg",
-      "images/cars/kia-niro/kia-niro-5.jpg",
-      "images/cars/kia-niro/kia-niro-6.jpg",
-      "images/cars/kia-niro/kia-niro-7.jpg"
-    ]
-  },
-  {
-    "id": "renault-samsung-qm6-2022",
-    "brand": "Renault Samsung",
-    "model": "QM6",
-    "year": 2022,
-    "engineVolume": 2,
-    "horsePower": 144,
-    "transmission": "Automatic",
-    "drivetrain": "AWD",
-    "mileage": 19900,
-    "price": 25800,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/renault-samsung-qm6/renault-samsung-qm6-1.jpg",
-      "images/cars/renault-samsung-qm6/renault-samsung-qm6-2.jpg",
-      "images/cars/renault-samsung-qm6/renault-samsung-qm6-3.jpg",
-      "images/cars/renault-samsung-qm6/renault-samsung-qm6-4.jpg",
-      "images/cars/renault-samsung-qm6/renault-samsung-qm6-5.jpg",
-      "images/cars/renault-samsung-qm6/renault-samsung-qm6-6.jpg",
-      "images/cars/renault-samsung-qm6/renault-samsung-qm6-7.jpg"
-    ]
-  },
-  {
-    "id": "bmw-2-active-tourer-2022",
-    "brand": "BMW",
-    "model": "2 Series Active Tourer 218D",
-    "year": 2022,
-    "engineVolume": 2,
-    "horsePower": 150,
-    "transmission": "Automatic",
-    "drivetrain": "AWD",
-    "mileage": 37300,
-    "price": 34700,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/bmw-2-active-tourer/bmw-2-active-tourer-1.jpg",
-      "images/cars/bmw-2-active-tourer/bmw-2-active-tourer-2.jpg",
-      "images/cars/bmw-2-active-tourer/bmw-2-active-tourer-3.jpg",
-      "images/cars/bmw-2-active-tourer/bmw-2-active-tourer-4.jpg",
-      "images/cars/bmw-2-active-tourer/bmw-2-active-tourer-5.jpg",
-      "images/cars/bmw-2-active-tourer/bmw-2-active-tourer-6.jpg",
-      "images/cars/bmw-2-active-tourer/bmw-2-active-tourer-7.jpg",
-      "images/cars/bmw-2-active-tourer/bmw-2-active-tourer-8.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-tavendor-2026",
-    "brand": "Volkswagen",
-    "model": "Tavendor",
-    "year": 2026,
-    "engineVolume": 2,
-    "horsePower": 220,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 65100,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-1.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-2.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-3.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-4.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-5.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-6.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-7.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-8.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-9.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-10.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-11.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-12.jpg",
-      "images/cars/volkswagen-tavendor/volkswagen-tavendor-13.jpg"
-    ]
-  },
-  {
-    "id": "changan-eado-2025",
-    "brand": "Changan",
-    "model": "Eado",
-    "year": 2025,
-    "engineVolume": 1.6,
-    "horsePower": 128,
-    "transmission": "CVT",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 18500,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/changan-eado/changan-eado-1.jpg",
-      "images/cars/changan-eado/changan-eado-2.jpg",
-      "images/cars/changan-eado/changan-eado-3.jpg",
-      "images/cars/changan-eado/changan-eado-4.jpg",
-      "images/cars/changan-eado/changan-eado-5.jpg",
-      "images/cars/changan-eado/changan-eado-6.jpg",
-      "images/cars/changan-eado/changan-eado-7.jpg"
-    ]
-  },
-  {
-    "id": "skoda-superb-2026",
-    "brand": "Skoda",
-    "model": "Superb",
-    "year": 2026,
-    "engineVolume": 1.4,
-    "horsePower": 150,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 32300,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Skoda-Superb/Skoda-Superb-1.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-2.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-3.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-4.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-5.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-6.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-7.jpg",
-      "images/cars/Skoda-Superb/Skoda-Superb-8.jpg"
-    ]
-  },
-  {
-    "id": "honda-fit-2022",
-    "brand": "Honda",
-    "model": "Fit",
-    "year": 2022,
-    "engineVolume": 1.5,
-    "horsePower": 130,
-    "transmission": "CVT",
-    "drivetrain": "AWD",
-    "mileage": 18000,
-    "price": 19500,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/honda-fit/honda-fit-1.jpg",
-      "images/cars/honda-fit/honda-fit-2.jpg",
-      "images/cars/honda-fit/honda-fit-3.jpg",
-      "images/cars/honda-fit/honda-fit-4.jpg",
-      "images/cars/honda-fit/honda-fit-5.jpg",
-      "images/cars/honda-fit/honda-fit-6.jpg",
-      "images/cars/honda-fit/honda-fit-7.jpg",
-      "images/cars/honda-fit/honda-fit-8.jpg",
-      "images/cars/honda-fit/honda-fit-9.jpg"
-    ]
-  },
-  {
-    "id": "honda-cr-v-2026",
-    "brand": "Honda",
-    "model": "CR-V",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 193,
-    "transmission": "Automatic",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 45500,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/honda-cr-v/honda-cr-v-1.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-2.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-3.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-4.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-5.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-6.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-7.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-8.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-9.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-10.jpg",
-      "images/cars/honda-cr-v/honda-cr-v-11.jpg"
-    ]
-  },
-  {
-    "id": "bmw-330li-2025",
-    "brand": "BMW",
-    "model": "330Li",
-    "year": 2025,
-    "engineVolume": 2,
-    "horsePower": 245,
-    "transmission": "Automatic",
-    "drivetrain": "RWD",
-    "mileage": 2600,
-    "price": 59700,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/bmw-330li/bmw-330li-1.jpg",
-      "images/cars/bmw-330li/bmw-330li-2.jpg",
-      "images/cars/bmw-330li/bmw-330li-3.jpg",
-      "images/cars/bmw-330li/bmw-330li-4.jpg",
-      "images/cars/bmw-330li/bmw-330li-5.jpg",
-      "images/cars/bmw-330li/bmw-330li-6.jpg"
-    ]
-  },
-  {
-    "id": "audi-a3l-2026",
-    "brand": "Audi",
-    "model": "A3L",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 160,
-    "transmission": "Automatic",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 35800,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/audi-a3l/audi-a3l-1.jpg",
-      "images/cars/audi-a3l/audi-a3l-2.jpg",
-      "images/cars/audi-a3l/audi-a3l-3.jpg",
-      "images/cars/audi-a3l/audi-a3l-4.jpg",
-      "images/cars/audi-a3l/audi-a3l-5.jpg",
-      "images/cars/audi-a3l/audi-a3l-6.jpg",
-      "images/cars/audi-a3l/audi-a3l-7.jpg",
-      "images/cars/audi-a3l/audi-a3l-8.jpg"
-    ]
-  },
-  {
-    "id": "geely-galaxy-starship-7-2026",
-    "brand": "Geely",
-    "model": "Galaxy Starship 7",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 238,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 39000,
-    "priceIsFrom": false,
-    "features": [
-      "Hybrid Powertrain"
-    ],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-1.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-2.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-3.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-4.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-5.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/Geely-Galaxy-Starship-7-6.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/geely-galaxy-starship-7-7.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/geely-galaxy-starship-7-8.jpg",
-      "images/cars/Geely-Galaxy-Starship-7/geely-galaxy-starship-7-9.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-lamando-l-2022",
-    "brand": "Volkswagen",
-    "model": "Lamando L",
-    "year": 2022,
-    "engineVolume": 1.4,
-    "horsePower": 149,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "AWD",
-    "mileage": 17400,
-    "price": 23000,
-    "priceIsFrom": false,
-    "features": [],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-1.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-2.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-3.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-4.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-5.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-6.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-7.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-8.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-9.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-10.jpg",
-      "images/cars/volkswagen-lamando-l/volkswagen-lamando-l-11.jpg"
-    ]
-  },
-  {
-    "id": "kia-sorento-2026",
-    "brand": "KIA",
-    "model": "Sorento",
-    "year": 2026,
-    "engineVolume": 2.2,
-    "horsePower": 194,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 70100,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/kia-sorento/kia-sorento-1.jpg",
-      "images/cars/kia-sorento/kia-sorento-2.jpg",
-      "images/cars/kia-sorento/kia-sorento-3.jpg",
-      "images/cars/kia-sorento/kia-sorento-4.jpg",
-      "images/cars/kia-sorento/kia-sorento-5.jpg",
-      "images/cars/kia-sorento/kia-sorento-6.jpg",
-      "images/cars/kia-sorento/kia-sorento-7.jpg"
-    ]
-  },
-  {
-    "id": "kia-seltos-2022",
-    "brand": "Kia",
-    "model": "Seltos",
-    "year": 2022,
-    "engineVolume": 1.6,
-    "horsePower": 136,
-    "transmission": "Dual-Clutch",
-    "drivetrain": "AWD",
-    "mileage": 17400,
-    "price": 29900,
-    "priceIsFrom": false,
-    "features": [
-      "Bespoke Specification"
-    ],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/kia-seltos/kia-seltos-1.jpg",
-      "images/cars/kia-seltos/kia-seltos-2.jpg",
-      "images/cars/kia-seltos/kia-seltos-3.jpg",
-      "images/cars/kia-seltos/kia-seltos-4.jpg",
-      "images/cars/kia-seltos/kia-seltos-5.jpg",
-      "images/cars/kia-seltos/kia-seltos-6.jpg",
-      "images/cars/kia-seltos/kia-seltos-7.jpg"
-    ]
-  },
-  {
-    "id": "lixiang-l6-max-2026",
-    "brand": "Lixiang",
-    "model": "L6 Max",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 405,
-    "transmission": "Automatic",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 86700,
-    "priceIsFrom": false,
-    "features": [],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/lixiang-l6-max/lixiang-l6-max-1.jpg",
-      "images/cars/lixiang-l6-max/lixiang-l6-max-2.jpg",
-      "images/cars/lixiang-l6-max/lixiang-l6-max-3.jpg",
-      "images/cars/lixiang-l6-max/lixiang-l6-max-4.jpg",
-      "images/cars/lixiang-l6-max/lixiang-l6-max-5.jpg",
-      "images/cars/lixiang-l6-max/lixiang-l6-max-6.jpg",
-      "images/cars/lixiang-l6-max/lixiang-l6-max-7.jpg",
-      "images/cars/lixiang-l6-max/lixiang-l6-max-8.jpg",
-      "images/cars/lixiang-l6-max/lixiang-l6-max-9.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-jetta-2023",
-    "brand": "Volkswagen",
-    "model": "Jetta",
-    "year": 2023,
-    "engineVolume": 1.5,
-    "horsePower": 158,
-    "transmission": "Automatic",
-    "drivetrain": "AWD",
-    "mileage": 17250,
-    "price": 27100,
-    "priceIsFrom": false,
-    "features": [],
-    "location": "South Korea",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/volkswagen-jetta/volkswagen-jetta-1.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-2.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-3.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-4.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-5.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-6.jpg",
-      "images/cars/volkswagen-jetta/volkswagen-jetta-7.jpg"
-    ]
-  },
-  {
-    "id": "volkswagen-tharu-2026",
-    "brand": "Volkswagen",
-    "model": "Tharu",
-    "year": 2026,
-    "engineVolume": 1.5,
-    "horsePower": 160,
-    "transmission": "Automatic",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 26000,
-    "priceIsFrom": false,
-    "features": [],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/volkswagen-tharu/volkswagen-tharu-1.jpg",
-      "images/cars/volkswagen-tharu/volkswagen-tharu-2.jpg",
-      "images/cars/volkswagen-tharu/volkswagen-tharu-3.jpg",
-      "images/cars/volkswagen-tharu/volkswagen-tharu-4.jpg",
-      "images/cars/volkswagen-tharu/volkswagen-tharu-5.jpg"
-    ]
-  },
-  {
-    "id": "mercedes-benz-eqe-500-2026",
-    "brand": "Mercedes-Benz",
-    "model": "EQE 500",
-    "year": 2026,
-    "engineVolume": null,
-    "horsePower": 408,
-    "transmission": "Automatic",
-    "drivetrain": "AWD",
-    "mileage": 0,
-    "price": 71600,
-    "priceIsFrom": false,
-    "features": [],
-    "location": "Asia Spec",
-    "status": "Available to Order",
-    "images": [
-      "images/cars/mercedes-benz-eqe-500/mercedes-benz-eqe-500-1.jpg",
-      "images/cars/mercedes-benz-eqe-500/mercedes-benz-eqe-500-2.jpg",
-      "images/cars/mercedes-benz-eqe-500/mercedes-benz-eqe-500-3.jpg",
-      "images/cars/mercedes-benz-eqe-500/mercedes-benz-eqe-500-4.jpg",
-      "images/cars/mercedes-benz-eqe-500/mercedes-benz-eqe-500-5.jpg"
+      "images/cars/kia-telluride-xpro-2026.webp"
     ]
   }
 ];
-  var REVIEWS = [];
-  var YANDEX_REVIEWS = [];
-  var CLIENT_PHOTOS = [
-  {
-    "src": "images/clients/tiguan-blue.jpg",
-    "alt": "Client handover presentation of a pearl-white Volkswagen SUV with signature red ribbon"
-  },
-  {
-    "src": "images/clients/tiguan-family.webp",
-    "alt": "Family taking delivery of their metallic blue Volkswagen Tiguan SUV"
-  },
-  {
-    "src": "images/clients/kia-carnival.jpg",
-    "alt": "Handshake at key presentation for a Kia Carnival executive family van"
-  },
-  {
-    "src": "images/clients/kia-seltos-1.jpg",
-    "alt": "Client handshake alongside a dark metallic Kia Seltos crossover"
-  },
-  {
-    "src": "images/clients/kia-seltos-blonde.jpg",
-    "alt": "Client celebrating handover of a white Kia Seltos SUV"
-  },
-  {
-    "src": "images/clients/bmw-black.jpg",
-    "alt": "Keys presented for a black BMW executive crossover"
-  },
-  {
-    "src": "images/clients/skoda-superb.webp",
-    "alt": "Sunny outdoor key presentation with signature red delivery bow"
-  },
-  {
-    "src": "images/clients/toyota-rav4.webp",
-    "alt": "Handshake on delivery day in front of a black Toyota RAV4 AWD"
-  },
-  {
-    "src": "images/clients/mazda-cx5.jpg",
-    "alt": "Concierge key handover for a dark metallic Mazda CX-5 SUV"
-  },
-  {
-    "src": "images/clients/tiguan-rline.jpg",
-    "alt": "Black R-Line SUV prepared with red bow on handover day"
-  },
-  {
-    "src": "images/clients/jetour-t2.jpg",
-    "alt": "Golden-hour handshake during off-road SUV delivery"
-  },
-  {
-    "src": "images/clients/hyundai-sonata.jpg",
-    "alt": "Evening handover presentation of a black Hyundai Sonata sedan"
-  }
-];
-  var PROCESS_LAST_PHOTO = { src: 'images/clients/tiguan-blue.jpg', alt: 'Client receiving turnkey vehicle handover with complete US title documentation', style: 'object-position: 50% 80%;' };
-  var VIDEOS = [];
-  var CLIPS = [];
+  var PROCESS_LAST_PHOTO = { src: 'images/showcase/handover-keys.webp', alt: 'Concierge key fob presentation on leather console', style: 'object-position: 50% 50%;' };
   var FAQ = [
   {
     "q": "How long does international sourcing and enclosed delivery take?",
@@ -2792,7 +1286,7 @@
       if (!raf) raf = requestAnimationFrame(tick);
     }, { passive: true });
 
-    var CLICKY = 'a, button, [role="option"], [role="button"], .sel__btn, .sel__opt, .select-row, .country-row, .gallery__item, .car-card, .filter, .faq__q, [data-cursor]';
+    var CLICKY = 'a, button, [role="option"], [role="button"], .sel__btn, .sel__opt, .select-row, .country-row, .car-card, .filter, .faq__q, [data-cursor]';
     var TEXTY = 'input:not([type="hidden"]):not([type="checkbox"]), textarea';
 
     function resolveLabel(el) {
@@ -2807,7 +1301,6 @@
       if (el.matches('.map-shield')) return 'Map';
       if (el.matches('.sel__btn, .sel__opt, .select-row, .country-row, .phone-code')) return 'Pick';
       if (el.matches('.filter')) return 'Filter';
-      if (el.matches('.gallery__item')) return 'Zoom';
       if (el.matches('.faq__q')) return 'Read';
       if (el.matches('.car-card')) return 'Spec';
       if (el.matches('a[href^="tel:"]')) return 'Call';
@@ -2831,6 +1324,7 @@
     }
 
     function resetCursor() { setState(null); show(false); }
+    document.addEventListener('pointerleave', resetCursor);
 
     document.addEventListener('mouseover', function (e) {
       if (e.target && e.target.closest && e.target.closest('[data-cursor-off], .map-frame, iframe')) {
@@ -3056,6 +1550,7 @@
     var m = mileageText(car);
     if (m) out.push(m);
     if (car.engineVolume) out.push(car.engineVolume.toFixed(1) + 'L');
+    else if (car.evSpecs) out.push('Electric');
     if (car.transmission) out.push(car.transmission);
     return out;
   }
@@ -3337,147 +1832,6 @@
     buildFilters();
     draw();
     bindCarCards(grid);
-  }
-  function reviewCardHtml(review) {
-    var stars = '';
-    for (var i = 0; i < 5; i++) {
-      stars += '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m12 3.5 2.7 5.5 6 .9-4.35 4.2 1.03 6-5.38-2.83L6.62 20.1l1.03-6L3.3 9.9l6-.9z"/></svg>';
-    }
-    var playBadge = review.video
-      ? '<span class="review__play" aria-hidden="true">' +
-          '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>' +
-          '<em>' + esc(review.dur || '') + '</em>' +
-        '</span>'
-      : '';
-    var mediaInner = review.photo
-      ? '<img src="' + esc(review.photo) + '" alt="' +
-        esc(review.name ? review.name + ' —  Vanguard, ' + (review.car || '') : ' Vanguard   ') +
-        '" loading="lazy" decoding="async" width="640" height="400">' + playBadge
-      : '';
-    var media = '';
-    if (review.photo && review.video) {
-      media = '<button class="review__media review__media--play" type="button" data-review-video="' +
-        esc(review.video) + '" aria-label=" -: ' + esc(review.name) + '">' + mediaInner + '</button>';
-    } else if (review.photo) {
-      media = '<div class="review__media">' + mediaInner + '</div>';
-    }
-    var avatar = review.photo ? '' :
-      '<div class="review__avatar" aria-hidden="true">' +
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' +
-      '<circle cx="12" cy="8.5" r="3.75"/><path d="M4.5 20c0-3.6 3.4-5.75 7.5-5.75s7.5 2.15 7.5 5.75"/>' +
-      '</svg>' +
-      '</div>';
-    var sub = [review.city, review.car].filter(Boolean).join(' · ');
-    var meta = [review.date, review.source].filter(Boolean).join(' · ');
-    return '' +
-      '<div class="carousel__slide">' +
-      '<article class="review">' +
-      media +
-      '<svg class="review__quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-      '<path d="M9 6C6.2 7.4 4.5 10 4.5 13.2V18h6v-5.4H7.8c0-2 .6-3.4 2.4-4.4z"/>' +
-      '<path d="M19 6c-2.8 1.4-4.5 4-4.5 7.2V18h6v-5.4h-2.7c0-2 .6-3.4 2.4-4.4z"/>' +
-      '</svg>' +
-      '<div class="review__stars" aria-hidden="true">' + stars + '</div>' +
-      '<span class="sr-only">Rated 5 out of 5</span>' +
-      '<p class="review__text">' + esc(review.text) + '</p>' +
-      '<div class="review__person">' + avatar +
-      '<div class="review__meta">' +
-      '<div class="review__name">' + esc(review.name) + '</div>' +
-      (sub ? '<div class="review__city">' + esc(sub) + '</div>' : '') +
-      (meta ? '<div class="review__src">' + esc(meta) + '</div>' : '') +
-      '</div>' +
-      '</div>' +
-      '</article>' +
-      '</div>';
-  }
-  function setupReviewsCarousel() {
-    var root = document.getElementById('reviewsCarousel');
-    if (!root) return;
-    var list = REVIEWS.filter(function (r) { return r && (r.text || r.photo); });
-    if (!list.length) {
-      var section = root.closest('section');
-      if (section) section.remove();
-      document.querySelectorAll('a[href="#reviews"], a[href="index.html#reviews"]').forEach(function (link) {
-        link.remove();
-      });
-      return;
-    }
-    var track = root.querySelector('.carousel__track');
-    var dotsBox = root.querySelector('.carousel__dots');
-    var prevBtn = root.querySelector('.carousel__arrow--prev');
-    var nextBtn = root.querySelector('.carousel__arrow--next');
-    track.innerHTML = list.map(reviewCardHtml).join('');
-    var slides = track.querySelectorAll('.carousel__slide');
-    var index = 0, perView = 1, maxIndex = 0, timer = null;
-    var DELAY = 6500;
-    var cachedWidth = 0;
-    function calcPerView() {
-      var w = cachedWidth || window.innerWidth;
-      return w >= 900 ? 3 : (w >= 560 ? 2 : 1);
-    }
-    function layout() {
-      perView = calcPerView();
-      maxIndex = Math.max(0, list.length - perView);
-      if (index > maxIndex) index = maxIndex;
-      slides.forEach(function (s) { s.style.width = (100 / perView) + '%'; });
-      renderDots();
-      apply();
-    }
-    function apply() {
-      track.style.transform = 'translateX(' + (-index * (100 / perView)) + '%)';
-      dotsBox.querySelectorAll('.carousel__dot').forEach(function (d, i) {
-        d.classList.toggle('is-active', i === index);
-        d.setAttribute('aria-current', i === index ? 'true' : 'false');
-      });
-      if (prevBtn) prevBtn.disabled = index === 0;
-      if (nextBtn) nextBtn.disabled = index === maxIndex;
-    }
-    function renderDots() {
-      var html = '';
-      for (var i = 0; i <= maxIndex; i++) {
-        html += '<button class="carousel__dot" type="button" data-go="' + i + '" aria-label=" ' + (i + 1) + '"></button>';
-      }
-      dotsBox.innerHTML = html;
-    }
-    function go(i) {
-      index = i < 0 ? maxIndex : (i > maxIndex ? 0 : i);
-      apply();
-    }
-    function start() {
-      if (reduceMotion || list.length <= perView) return;
-      stop();
-      timer = setInterval(function () { go(index + 1); }, DELAY);
-    }
-    function stop() {
-      if (timer) { clearInterval(timer); timer = null; }
-    }
-    dotsBox.addEventListener('click', function (e) {
-      var dot = e.target.closest('[data-go]');
-      if (!dot) return;
-      go(parseInt(dot.getAttribute('data-go'), 10) || 0);
-      start();
-    });
-    if (prevBtn) prevBtn.addEventListener('click', function () { go(index - 1); start(); });
-    if (nextBtn) nextBtn.addEventListener('click', function () { go(index + 1); start(); });
-    root.addEventListener('mouseenter', stop);
-    root.addEventListener('mouseleave', start);
-    root.addEventListener('touchstart', stop, { passive: true });
-    root.addEventListener('touchend', function () { setTimeout(start, 3000); }, { passive: true });
-    addSwipe(root, function () { go(index + 1); }, function () { go(index - 1); });
-    if ('ResizeObserver' in window) {
-      new ResizeObserver(function (entries) {
-        if (entries && entries[0]) cachedWidth = entries[0].contentRect.width;
-        layout();
-      }).observe(root);
-    } else {
-      var resizeTimer = null;
-      window.addEventListener('resize', function () {
-        clearTimeout(resizeTimer);
-        resizeTimer = setTimeout(layout, 150);
-      });
-    }
-    layout();
-    start();
   }
   function sendLead(payload) {
     if (!FORM_ENDPOINT) {
@@ -3766,206 +2120,6 @@
     }, { threshold: 0.5 });
     nums.forEach(function (el) { observer.observe(el); });
   }
-  function setupGallery() {
-    var grid = document.getElementById('galleryGrid');
-    if (!grid) return;
-    var photos = CLIENT_PHOTOS.filter(function (p) { return p && p.src; });
-    var section = grid.closest('section');
-    if (!photos.length) {
-      if (section) section.remove();
-      return;
-    }
-    var onReviewsPage = !!document.querySelector('.gallery--mosaic');
-    var BATCH = 12;
-    var loaded = 0;
-    function tileHtml(photo, i) {
-      var styleStr = photo.style ? ' style="' + esc(photo.style) + '"' : '';
-      return '<button class="gallery__item" type="button" data-gallery="' + i + '">' +
-        '<img src="' + esc(photo.src) + '" alt="' + esc(photo.alt) + '" loading="lazy" decoding="async" ' +
-        'width="600" height="450"' + styleStr + '>' +
-        '<span class="gallery__zoom" aria-hidden="true">' +
-          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">' +
-          '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/><path d="M11 8.5v5M8.5 11h5"/></svg>' +
-        '</span>' +
-      '</button>';
-    }
-    function addBatch(n) {
-      var next = photos.slice(loaded, loaded + n);
-      if (!next.length) return;
-      var html = next.map(function (p, k) { return tileHtml(p, loaded + k); }).join('');
-      grid.insertAdjacentHTML('beforeend', html);
-      var fresh = Array.prototype.slice.call(grid.querySelectorAll('.gallery__item')).slice(loaded);
-      setupReveal(fresh);
-      loaded += next.length;
-    }
-    addBatch(onReviewsPage ? photos.length : BATCH);
-    grid.addEventListener('click', function (e) {
-      var item = e.target.closest('[data-gallery]');
-      if (!item) return;
-      var i = parseInt(item.getAttribute('data-gallery'), 10) || 0;
-      lightbox.open(photos.map(function (p) { return { src: p.src, alt: p.alt }; }), i);
-    });
-    grid.addEventListener('error', function (e) {
-      if (e.target && e.target.tagName === 'IMG') {
-        var tile = e.target.closest('.gallery__item');
-        if (tile) tile.remove();
-      }
-    }, true);
-    var more = document.getElementById('galleryMore');
-    if (!more) return;
-    if (!onReviewsPage) {
-      if (photos.length <= loaded) more.remove();
-      else more.textContent = 'View All Handover Photos';
-      return;
-    }
-    if (photos.length <= loaded) { more.remove(); return; }
-    more.textContent = 'Load More Photos';
-    more.removeAttribute('href');
-    more.addEventListener('click', function (e) {
-      e.preventDefault();
-      addBatch(BATCH);
-      if (loaded >= photos.length) more.remove();
-    });
-  }
-  function createVideoPlayer() {
-    var box = null, frame = null, lastFocus = null;
-    function build() {
-      box = document.createElement('div');
-      box.className = 'vbox';
-      box.setAttribute('role', 'dialog');
-      box.setAttribute('aria-modal', 'true');
-      box.setAttribute('aria-label', 'Delivery Moment Clip');
-      box.innerHTML =
-        '<button class="vbox__close" type="button" aria-label="Close">' +
-          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>' +
-        '</button>' +
-        '<div class="vbox__frame"></div>';
-      document.body.appendChild(box);
-      frame = box.querySelector('.vbox__frame');
-      box.querySelector('.vbox__close').addEventListener('click', close);
-      box.addEventListener('click', function (e) {
-        if (e.target === box || e.target === frame) close();
-      });
-    }
-    function open(src) {
-      if (!src) return;
-      if (!box) build();
-      document.querySelectorAll('.cursor-dot, .cursor-ring').forEach(function (el) {
-        el.classList.remove('is-off');
-      });
-      lastFocus = document.activeElement;
-      var html = '<div class="cvp-container">' +
-        '<video src="' + esc(src) + '" autoplay playsinline preload="auto"></video>' +
-        '<div class="cvp-loader" aria-live="polite"><span></span>Loading clip...</div>' +
-        '<div class="cvp-controls">' +
-          '<button class="cvp-btn cvp-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>' +
-          '<div class="cvp-progress-wrap"><div class="cvp-progress-bar"></div></div>' +
-          '<div class="cvp-vol-wrap">' +
-            '<button class="cvp-btn cvp-mute"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg></button>' +
-            '<input type="range" class="cvp-vol-slider" min="0" max="1" step="0.05" value="1">' +
-          '</div>' +
-          '<button class="cvp-btn cvp-fullscreen"><svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg></button>' +
-        '</div>' +
-      '</div>';
-      frame.innerHTML = html;
-      var vid = frame.querySelector('video');
-      if (vid) {
-        vid.volume = 0;
-        vid.muted = true;
-        var loader = frame.querySelector('.cvp-loader');
-        function hideLoader() { if (loader) loader.classList.add('is-hidden'); }
-        function showLoader() { if (loader) loader.classList.remove('is-hidden'); }
-        vid.addEventListener('canplay', hideLoader);
-        vid.addEventListener('playing', hideLoader);
-        vid.addEventListener('waiting', showLoader);
-        vid.addEventListener('error', function () {
-          if (loader) loader.textContent = 'Clip unavailable';
-        });
-        var playBtn = frame.querySelector('.cvp-play');
-        var progWrap = frame.querySelector('.cvp-progress-wrap');
-        var progBar = frame.querySelector('.cvp-progress-bar');
-        var muteBtn = frame.querySelector('.cvp-mute');
-        var volSlider = frame.querySelector('.cvp-vol-slider');
-        var fsBtn = frame.querySelector('.cvp-fullscreen');
-        var container = frame.querySelector('.cvp-container');
-        playBtn.addEventListener('click', function() {
-          if (vid.paused) vid.play();
-          else vid.pause();
-        });
-        vid.addEventListener('play', function() {
-          playBtn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>';
-        });
-        vid.addEventListener('pause', function() {
-          playBtn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>';
-        });
-        vid.addEventListener('timeupdate', function() {
-          var pct = (vid.currentTime / vid.duration) * 100 || 0;
-          progBar.style.width = pct + '%';
-        });
-        progWrap.addEventListener('click', function(e) {
-          var rect = progWrap.getBoundingClientRect();
-          var pos = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
-          vid.currentTime = pos * vid.duration;
-        });
-        volSlider.addEventListener('input', function(e) {
-          vid.volume = e.target.value;
-          vid.muted = (vid.volume == 0);
-        });
-        muteBtn.addEventListener('click', function() {
-          vid.muted = !vid.muted;
-          if (vid.muted) volSlider.value = 0;
-          else {
-            if (vid.volume == 0) vid.volume = 1;
-            volSlider.value = vid.volume;
-          }
-        });
-        fsBtn.addEventListener('click', function() {
-          if (!document.fullscreenElement) {
-             var dot = document.querySelector('.cursor-dot');
-             var ring = document.querySelector('.cursor-ring');
-             if (dot) container.appendChild(dot);
-             if (ring) container.appendChild(ring);
-             container.requestFullscreen().catch(function(){});
-          } else {
-             document.exitFullscreen();
-          }
-        });
-        document.addEventListener('fullscreenchange', function() {
-          if (!document.fullscreenElement) {
-             var dot = document.querySelector('.cursor-dot');
-             var ring = document.querySelector('.cursor-ring');
-             if (dot) document.body.appendChild(dot);
-             if (ring) document.body.appendChild(ring);
-          }
-        });
-      }
-      box.classList.add('is-open');
-      scrollLock(true);
-      document.addEventListener('keydown', onKey);
-      box.querySelector('.vbox__close').focus();
-    }
-    function close() {
-      if (!box) return;
-      box.classList.remove('is-open');
-      frame.innerHTML = '';
-      document.removeEventListener('keydown', onKey);
-      if (!document.querySelector('.modal.is-open, .lightbox.is-open, .menu.is-open')) scrollLock(false);
-      if (lastFocus && lastFocus.focus) lastFocus.focus();
-    }
-    function onKey(e) {
-      trapFocus(e, box);
-      if (e.key === 'Escape') close();
-    }
-    return { open: open, close: close };
-  }
-  var videoPlayer = createVideoPlayer();
-  function bindReviewVideos() {
-    document.addEventListener('click', function (e) {
-      var btn = e.target.closest('[data-review-video]');
-      if (!btn) return;
-      videoPlayer.open(btn.getAttribute('data-review-video'));
-    });
-  }
   function setupFaq() {
     var box = document.getElementById('faqList');
     if (!box) return;
@@ -4016,10 +2170,10 @@
     observer.observe(hero);
   }
   var QUIZ_STEPS = [
-    { key: 'state', q: 'Preferred vehicle condition?', opts: ['Factory New', 'Certified Pre-Owned', 'Open to Both'] },
-    { key: 'from',  q: 'Preferred sourcing hub?',      opts: ['Germany (EU)', 'South Korea', 'Dubai (UAE)', 'Domestic USA', 'No Preference'] },
-    { key: 'budget',q: 'Target turnkey budget?',       opts: ['Under $35,000', '$35,000 – $60,000', '$60,000 – $100,000', '$100,000+'] },
-    { key: 'body',  q: 'Preferred body style?',        opts: ['Executive Sedan', 'Luxury SUV', 'Performance Coupe', 'MPV / Lounge'] }
+    { key: 'state',  q: 'Preferred vehicle condition?', opts: ['Factory New', 'Certified Pre-Owned', 'Open to Both'] },
+    { key: 'from',   q: 'Preferred sourcing hub?',      opts: ['Germany (EU)', 'Domestic USA', 'United Kingdom', 'Dubai (UAE)', 'Switzerland', 'South Korea', 'No Preference'] },
+    { key: 'budget', q: 'Target turnkey budget?',       opts: ['Under $80,000', '$80,000 – $130,000', '$130,000 – $220,000', '$220,000+'] },
+    { key: 'body',   q: 'Preferred body style?',        opts: ['Executive Sedan', 'Luxury SUV', 'Performance Coupe', 'Sportback / Touring'] }
   ];
   function setupQuiz() {
     var root = document.getElementById('quiz');
@@ -4170,70 +2324,6 @@
     }
     draw();
   }
-  function videoCardHtml(v) {
-    var poster = v.poster
-      ? '<img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" decoding="async" ' +
-        'width="640" height="400">'
-      : '';
-    return '<button class="vcard" type="button" data-video="' + esc(v.file) + '">' +
-      '<span class="vcard__media">' + poster +
-        '<span class="vcard__play" aria-hidden="true">' +
-          '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>' +
-        '</span>' +
-        (v.dur ? '<span class="vcard__dur">' + esc(v.dur) + '</span>' : '') +
-      '</span>' +
-      '<span class="vcard__body">' +
-        '<span class="vcard__title">' + esc(v.title) + '</span>' +
-        (v.note ? '<span class="vcard__note">' + esc(v.note) + '</span>' : '') +
-      '</span>' +
-    '</button>';
-  }
-  function fillVideoGrid(id, list) {
-    var grid = document.getElementById(id);
-    if (!grid) return;
-    var items = (list || []).filter(function (v) { return v && v.file; });
-    if (!items.length) {
-      var section = grid.closest('section');
-      if (section) section.remove();
-      return;
-    }
-    grid.innerHTML = items.map(videoCardHtml).join('');
-    setupReveal(grid.querySelectorAll('.vcard'));
-    grid.addEventListener('click', function (e) {
-      var card = e.target.closest('[data-video]');
-      if (!card) return;
-      videoPlayer.open(card.getAttribute('data-video'));
-    });
-  }
-  function setupVideoPages() {
-    fillVideoGrid('videoGrid', VIDEOS);
-    fillVideoGrid('clipGrid', CLIPS);
-  }
-  function setupYandexReviews() {
-    var box = document.getElementById('yaReviews');
-    if (!box) return;
-    var list = (YANDEX_REVIEWS || []).filter(function (r) { return r && r.text; });
-    if (!list.length) {
-      var section = box.closest('section');
-      if (section) section.remove();
-      return;
-    }
-    box.innerHTML = list.map(function (r) {
-      var sub = [r.car, r.date].filter(Boolean).join(' · ');
-      return '<article class="ya-card">' +
-        '<div class="ya-card__stars" aria-hidden="true">' +
-          '<svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3.5 2.7 5.5 6 .9-4.35 4.2 1.03 6-5.38-2.83L6.62 20.1l1.03-6L3.3 9.9l6-.9z"/></svg>'.repeat(5) +
-        '</div>' +
-        '<span class="sr-only">Rated 5 out of 5</span>' +
-        '<p class="ya-card__text">' + esc(r.text) + '</p>' +
-        '<div class="ya-card__foot">' +
-          '<span class="ya-card__name">' + esc(r.name) + '</span>' +
-          (sub ? '<span class="ya-card__sub">' + esc(sub) + '</span>' : '') +
-        '</div>' +
-      '</article>';
-    }).join('');
-    setupReveal(box.querySelectorAll('.ya-card'));
-  }
   function safe(name, fn) {
     try {
       if (typeof fn === 'function') {
@@ -4243,7 +2333,17 @@
       console.error('Module warning [' + name + ']:', e);
     }
   }
+  function syncConceptBar() {
+    var bar = document.querySelector('.concept-bar');
+    if (!bar) return;
+    function applyH() {
+      document.documentElement.style.setProperty('--concept-h', bar.offsetHeight + 'px');
+    }
+    applyH();
+    window.addEventListener('resize', applyH, { passive: true });
+  }
   function init() {
+    syncConceptBar();
     safe('module', setupMenu);
     safe('module', setupCursor);
     safe('module', setupLuxurySelects);
@@ -4251,16 +2351,11 @@
     safe('module', setupHeroPhoto);
     safe('module', setupTimeline);
     safe('module', setupProcessPanel);
-    safe('module', setupReviewsCarousel);
-    safe('module', setupYandexReviews);
     safe('module', setupCounters);
     safe('module', setupQuiz);
-    safe('module', setupGallery);
-    safe('module', setupVideoPages);
     safe('module', setupFaq);
     safe('module', setupMapShield);
     safe('module', setupDock);
-    safe('module', bindReviewVideos);
     safe('module', setupRequestForm);
     safe('module', initHomeCars);
     safe('module', initCatalogPage);

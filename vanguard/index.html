@@ -27,7 +27,8 @@ svg{display:block}
 h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:700;line-height:1.12;letter-spacing:-0.02em}
 .container{width:100%;max-width:var(--container);margin:0 auto;padding:0 20px}
 @media(min-width:768px){.container{padding:0 40px}}
-.header{position:sticky;top:0;z-index:400;background:var(--bg-page);border-bottom:1px solid var(--gold-line)}
+.concept-bar{position:sticky;top:0;z-index:410;background:#11100d;border-bottom:1px solid var(--gold-line);color:rgba(232,232,232,0.84);font-size:clamp(11px,2.6vw,12.5px);line-height:1.35;letter-spacing:0.04em;text-align:center;padding:6px 14px}
+.header{position:sticky;top:var(--concept-h,29px);z-index:400;background:var(--bg-page);border-bottom:1px solid var(--gold-line)}
 .header__inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--header-h)}
 .logo{font-family:var(--font-heading);font-weight:800;font-size:22px;color:var(--gold);letter-spacing:-0.01em;white-space:nowrap}
 .header__nav{display:none}
@@ -56,8 +57,9 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
 .btn--lg{padding:17px 34px;font-size:16px;min-height:56px}
 .btn--sm{padding:11px 20px;font-size:14px;min-height:44px}
 </style>
-<link rel="stylesheet" href="style.css?v=20261124_v5">
+<link rel="stylesheet" href="style.css?v=20261128_v6">
 </head><body>
+<div class="concept-bar" role="region" aria-label="Concept site notice">Concept site &middot; a fictional business designed by HS Frontend to show our work</div>
 <header class="header">
   <div class="container header__inner">
     <a href="index.html" class="logo">Vanguard</a>
@@ -65,7 +67,6 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
       <a href="about.html">About</a>
       <a href="catalog.html">Inventory</a>
       <a href="delivery.html">Global Logistics</a>
-      <a href="reviews.html">Gallery</a>
       <a href="#faq">FAQ</a>
       <a href="#office">Showroom</a>
       <a href="privacy.html" class="nav-minor">Privacy</a>
@@ -85,7 +86,6 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
     <a href="about.html">About Vanguard</a>
     <a href="catalog.html">Inventory Catalog</a>
     <a href="delivery.html">Logistics &amp; Customs</a>
-    <a href="reviews.html">Handover Gallery</a>
     <a href="#pick">Source a Vehicle</a>
     <a href="#faq">FAQ</a>
     <a href="#office">Scottsdale Showroom</a>
@@ -116,7 +116,7 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
       </p>
       <div class="hero__actions">
         <a href="#pick" class="btn btn--gold btn--lg">Configure Allocation</a>
-        <a href="catalog.html" class="btn btn--outline btn--lg">Explore 84+ Vehicles</a>
+        <a href="catalog.html" class="btn btn--outline btn--lg">Explore 40 Vehicles</a>
       </div>
       <p class="hero__trust">
         <span class="hero__trust-item">Fixed Contract Pricing</span>
@@ -182,10 +182,10 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
         </div>
         <div data-reveal>
           <div class="about__collage">
-            <img src="images/clients/tiguan-blue.jpg" alt="Mercedes-Benz client handover" loading="lazy" decoding="async" width="600" height="450">
-            <img src="images/clients/bmw-black.jpg" alt="BMW 5 Series concierge delivery" loading="lazy" decoding="async" width="600" height="450">
-            <img src="images/clients/tiguan-family.webp" alt="Family delivery presentation with red bow" loading="lazy" decoding="async" width="600" height="450">
-            <img src="images/clients/toyota-rav4.webp" alt="Turnkey SUV handover" loading="lazy" decoding="async" width="600" height="450">
+            <img src="images/showcase/about-home-1.webp" alt="White luxury SUV in studio showroom" loading="lazy" decoding="async" width="800" height="1000">
+            <img src="images/showcase/about-home-2.webp" alt="Black BMW performance vehicle in dark studio" loading="lazy" decoding="async" width="800" height="1000">
+            <img src="images/showcase/about-home-3.webp" alt="Luxury vehicle interior cockpit and key detail" loading="lazy" decoding="async" width="800" height="1000">
+            <img src="images/showcase/about-home-4.webp" alt="Dark luxury SUV prepared for dispatch" loading="lazy" decoding="async" width="800" height="1000">
           </div>
         </div>
       </div>
@@ -221,12 +221,12 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
         <p class="eyebrow" data-reveal>Live Allocations</p>
         <h2 class="section-title" data-reveal">Featured Inventory</h2>
         <p class="section-lead" data-reveal>
-          Current allocations ready for immediate reservation. Browse all 84+ vehicles with real-time filters in the full catalog.
+          Current allocations ready for immediate reservation. Browse all 40 vehicles with real-time filters in the full catalog.
         </p>
       </div>
       <div class="cards-grid cards-grid--3" id="homeGrid" aria-live="polite"></div>
       <div class="section-actions" data-reveal>
-        <a href="catalog.html" class="btn btn--outline">Open Full 84-Vehicle Catalog</a>
+        <a href="catalog.html" class="btn btn--outline">Open Full 40-Vehicle Catalog</a>
       </div>
     </div>
   </section>
@@ -276,7 +276,7 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
               <li class="step" data-reveal><div class="step__marker">05</div><div class="step__body"><svg class="step__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg><h3 class="step__title">Escrow Settlement &amp; Dispatch</h3><p class="step__desc">Milestone funds clear via commercial escrow and the vehicle enters insured enclosed transit.</p></div></li>
               <li class="step" data-reveal><div class="step__marker">06</div><div class="step__body"><svg class="step__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3 5 6v6c0 4.2 2.9 7.4 7 9 4.1-1.6 7-4.8 7-9V6z"/></svg><h3 class="step__title">Port &amp; Customs Clearance</h3><p class="step__desc">All duties, customs filings, and compliance documentation are executed by our licensed brokers.</p></div></li>
               <li class="step" data-reveal><div class="step__marker">07</div><div class="step__body"><svg class="step__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 6h12v10H2z"/><path d="M14 9.5h4l3 3.5V16h-7z"/><circle cx="7" cy="18.5" r="2"/><circle cx="17" cy="18.5" r="2"/></svg><h3 class="step__title">Enclosed Domestic Carrier</h3><p class="step__desc">GPS-tracked enclosed transport brings your vehicle to Scottsdale or directly to your residence nationwide.</p></div></li>
-              <li class="step" data-reveal><div class="step__marker">08</div><div class="step__body"><svg class="step__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="12" r="4"/><path d="M12 12h9"/></svg><h3 class="step__title">White-Glove Handover</h3><p class="step__desc">Detailed presentation with keys, inspection dossier, and complete registration paperwork.</p><div class="step__media"><img src="images/clients/tiguan-blue.jpg" alt="White-glove vehicle handover" loading="lazy" decoding="async" width="640" height="400" style="object-position: 50% 80%;"></div></div></li>
+              <li class="step" data-reveal><div class="step__marker">08</div><div class="step__body"><svg class="step__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="12" r="4"/><path d="M12 12h9"/></svg><h3 class="step__title">White-Glove Handover</h3><p class="step__desc">Detailed presentation with keys, inspection dossier, and complete registration paperwork.</p><div class="step__media"><img src="images/showcase/handover-keys.webp" alt="White-glove vehicle key handover" loading="lazy" decoding="async" width="960" height="600"></div></div></li>
             </ol>
           </div>
         </div>
@@ -313,19 +313,6 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
     </div>
   </section>
 
-  <section class="section divider-top" id="gallery">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow" data-reveal>Handovers</p>
-        <h2 class="section-title" data-reveal">Delivery Moments</h2>
-        <p class="section-lead" data-reveal">Real client key presentations. Click any photograph to inspect full-screen.</p>
-      </div>
-      <div class="gallery gallery--mosaic" id="galleryGrid"></div>
-      <div class="section-actions" data-reveal>
-        <a class="btn btn--outline" id="galleryMore" href="reviews.html">View Delivery Moments &amp; Clips</a>
-      </div>
-    </div>
-  </section>
 
   <section class="section divider-top" id="faq">
     <div class="container">
@@ -459,7 +446,7 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
         <h2 class="footer-top__title">Bespoke global sourcing, delivered enclosed to your driveway.</h2>
       </div>
       <div class="footer-top__actions">
-        <a href="catalog.html" class="btn btn--gold btn--sm" data-cursor="Explore">Browse 84 Vehicles</a>
+        <a href="catalog.html" class="btn btn--gold btn--sm" data-cursor="Explore">Browse 40 Vehicles</a>
         <a href="tel:+14805550194" class="btn btn--outline btn--sm" data-cursor="Call">+1 (480) 555-0194</a>
       </div>
     </div>
@@ -482,7 +469,6 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
             <a href="about.html" data-cursor="Open">About Us</a>
             <a href="catalog.html" data-cursor="Open">Inventory Catalog</a>
             <a href="delivery.html" data-cursor="Open">Logistics &amp; Customs</a>
-            <a href="reviews.html" data-cursor="Open">Handover Gallery</a>
             <a href="privacy.html" data-cursor="Open">Privacy Policy</a>
           </div>
         </div>
@@ -513,14 +499,14 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
       </p>
       <dl class="footer__requisites">
         <div><dt>Showcase Type</dt><dd>Fictional Studio Reference Architecture</dd></div>
-        <div><dt>Interactive Scope</dt><dd>6 Pages · 84-Vehicle Live Filter</dd></div>
+        <div><dt>Interactive Scope</dt><dd>5 Pages · 40-Vehicle Live Filter</dd></div>
         <div><dt>Demo Notice</dt><dd>Placeholder US contact &amp; spec data</dd></div>
         <div><dt>Engineered By</dt><dd>HS Frontend Studio</dd></div>
       </dl>
     </div>
 
     <div class="footer__bottom">
-      <span>&copy; 2026 Vanguard Bespoke Motors · Fictional Studio Reference Architecture (6-Page Showcase).</span>
+      <span>&copy; 2026 Vanguard Bespoke Motors · Fictional Studio Reference Architecture (5-Page Showcase).</span>
       <a href="privacy.html" data-cursor="Open">Privacy &amp; Data Protection</a>
     </div>
   </div>
@@ -538,12 +524,6 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
     </svg>
     Inquire
   </a>
-  <a class="dock__btn" href="reviews.html">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <polygon points="5 3 19 12 5 21 5 3"/>
-    </svg>
-    Gallery
-  </a>
   <a class="dock__btn dock__btn--gold" href="catalog.html">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M3 13h18M5.5 13l1.6-4.6A2 2 0 0 1 9 7h6a2 2 0 0 1 1.9 1.4L18.5 13"/>
@@ -552,6 +532,6 @@ h1,h2,h3{font-family:var(--font-heading);color:var(--text-heading);font-weight:7
     Inventory
   </a>
 </nav>
-<script src="app.js?v=20261124_v5" defer></script>
+<script src="app.js?v=20261128_v6" defer></script>
 </body>
 </html>

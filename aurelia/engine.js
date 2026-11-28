@@ -608,8 +608,15 @@ const Router = (() => {
 function initNav() {
   const nav = document.querySelector('.site-nav');
   if (!nav) return;
+  const syncConceptBar = () => {
+    const bar = document.querySelector('.concept-bar');
+    const ch = bar ? Math.round(bar.getBoundingClientRect().height) : 0;
+    document.documentElement.style.setProperty('--concept-h', ch + 'px');
+  };
+  syncConceptBar();
   let lastScroll = 0;
   if (!window._navInitialized) {
+    window.addEventListener('resize', syncConceptBar, { passive: true });
     window.addEventListener('scroll', () => {
       const menu = document.getElementById('mobile-menu');
       if (menu && menu.dataset.open === 'true') return;

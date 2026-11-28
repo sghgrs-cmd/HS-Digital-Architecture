@@ -252,8 +252,11 @@
     if (!nav) return;
 
     const syncHeight = () => {
+      const barEl = document.querySelector('.concept-bar');
+      const ch = barEl ? Math.round(barEl.getBoundingClientRect().height) : 0;
       const h = Math.round(nav.getBoundingClientRect().height);
-      if (h > 0) document.documentElement.style.setProperty('--nav-h', h + 'px');
+      document.documentElement.style.setProperty('--concept-h', ch + 'px');
+      if (h > 0) document.documentElement.style.setProperty('--nav-h', (ch + h) + 'px');
     };
     syncHeight();
     window.addEventListener('resize', syncHeight, { passive: true });
