@@ -492,7 +492,7 @@ html.cursor-on #cur-ring {
   top: 0;
   left: 0;
   right: 0;
-  z-index: 1005;
+  z-index: 2010;
   background: var(--espresso);
   color: rgba(253, 252, 248, 0.88);
   border-bottom: 1px solid rgba(212, 175, 55, 0.28);
@@ -3057,12 +3057,15 @@ html.menu-open .calculator-bar {
 
 .menu {
   position: fixed;
-  inset: 0;
+  top: var(--concept-h, 30px);
+  right: 0;
+  bottom: 0;
+  left: 0;
   z-index: 2000;
   background: var(--alabaster);
-  height: 100vh;
-  height: 100dvh;
-  max-height: 100dvh;
+  height: calc(100vh - var(--concept-h, 30px));
+  height: calc(100dvh - var(--concept-h, 30px));
+  max-height: calc(100dvh - var(--concept-h, 30px));
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
